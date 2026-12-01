@@ -1,0 +1,82 @@
+{
+  "revision": "v2",
+  "sha256": "7bd1113ce1d0410189108d0f39fa6d0b8375962f2c4de9f37850b663d5f1d13d",
+  "stats": {
+    "vertices": 4836,
+    "triangles": 2230,
+    "meshes": 45,
+    "bones": 24,
+    "clothBones": 4,
+    "maxWeightError": 2.9802322387695312e-08,
+    "bindError": 1.1444091807533141e-07
+  },
+  "userCorrections": {
+    "revision": "v2",
+    "gender": "male",
+    "source": "User correction, 2026-12-01",
+    "requirements": [
+      "角色是男生，头发是男生的短发，而不是女生的短发",
+      "头顶的贝雷帽要稍微比头宽一点，头可以小一点",
+      "手腿短一点"
+    ],
+    "implementation": {
+      "hair": "cropped temples above ears, short tapered nape, short staggered fringe, removed bob side panels",
+      "headScale": 0.86,
+      "hatWidthOverCroppedHair": 1.105263157894737,
+      "armLengthScale": 0.78,
+      "hipDrop": 0.25,
+      "shoeDimensions": "unchanged"
+    },
+    "priority": "Overrides conflicting generated v1 sheet hair and proportion inferences",
+    "retained": [
+      "cream beret",
+      "caramel apron and pocket/flat motifs",
+      "cream collar/cuffs",
+      "neck and rear bows",
+      "eight expressions, blink and native four cloth springs"
+    ]
+  },
+  "checks": {
+    "glb": true,
+    "expressions": true,
+    "resizedNormalEyeBounds": "matched actual Face XY within 1e-5 and front Z gap < .01",
+    "runArmCycleSamples": 49,
+    "nativeViewer": "actual final GLB normal/Happy inspected",
+    "fixedOfflineViewer": "male haircut, short limbs, Happy and in-place run inspected; native cloth kick still working",
+    "originalOutfit": "geometry/palette preserved apart from vertical reposition for shorter legs",
+    "protectedClothing": {
+      "parts": [
+        "Apron",
+        "Bodice",
+        "Collar",
+        "Shorts",
+        "NeckBow",
+        "Ribbon_L",
+        "Ribbon_R",
+        "BackBow",
+        "BackTie_L",
+        "BackTie_R",
+        "Pocket",
+        "PocketInset",
+        "PocketSpiral",
+        "CoffeeEmbroidery",
+        "BreadEmbroidery",
+        "StripeEmbroidery",
+        "PatchEmbroidery",
+        "Straps",
+        "Buttons",
+        "WaistBand"
+      ],
+      "onlyTranslationY": -0.25,
+      "maxVertexError": 0,
+      "colorsIdentical": true,
+      "shoesAndSocks": "exact source geometry preserved"
+    }
+  },
+  "limits": [
+    "No user appearance approval yet",
+    "Runtime expressions and springs are not baked into GLB",
+    "Full self collision/IK/other engines not verified",
+    "v1 multi-instance/import/save checks are historical; expression coordinate adaptation checked on v2 single-viewer, broader collection checks not repeated"
+  ]
+}
