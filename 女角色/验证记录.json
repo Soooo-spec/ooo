@@ -1,0 +1,12 @@
+{
+  "revision": "v2-zfight",
+  "sha256": "7b18fbe4ea392513357711e8a7e8fd52482d98cd003283b522fbd064ff05783d",
+  "ABCZero": true,
+  "report": "evidence/zfight/修复与验收报告.md",
+  "triangles": 3540,
+  "bones": 27,
+  "materials": 1,
+  "partCount": 55,
+  "browserFrames": 120,
+  "unclassifiedContactCandidates": 32
+}
