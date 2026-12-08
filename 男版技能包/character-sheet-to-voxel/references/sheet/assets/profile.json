@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "default_master": "style-master.png",
+  "supporting_example": "outfit-example.png",
+  "default_choice": "Current master: white floral-embroidered three-piece suit; outfit-example: purple cardigan look, same body",
+  "master_role": "Body, face, expression, pose, cameras, layout and rendering only",
+  "example_role": "Same body as master, alternate outfit: purple knit cardigan, white tee, rolled-up jeans, white sneakers. Garment and material reference only; not a second body master.",
+  "model_target": "voxel-reimu-refined-dynamics",
+  "assets": [
+    {
+      "path": "style-master.png",
+      "sha256": "d9b51548fc8d78e6f721e1df426fbe0574f61a9bba41683ccd464d2946d3ad8d",
+      "original_filename": "白色刺绣西装四视图-规范.png",
+      "description": "紫开衫牛仔裤四视图",
+      "note": "1774x887, 纯色底 #1B2A3B, 四列基线784, 身高700, 列中心240/651/1063/1520"
+    },
+    {
+      "path": "outfit-example.png",
+      "sha256": "49e148392b5d10699d81abe1efea38415b00441b95b109a7670719e273b62074",
+      "original_filename": "紫开衫四视图-规范.png"
+    }
+  ],
+  "replaced_at": "2026-12-08",
+  "previous_master": "style-master-reimu-v1.png",
+  "note": "母版仅约束身体、脸、表情、姿势、相机、版式与渲染；不注入该角色服装配色到新角色。",
+  "normalized_at": "2026-12-08",
+  "previous_example": "outfit-example-reimu-v1.png"
+}
