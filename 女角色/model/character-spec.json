@@ -1,0 +1,254 @@
+{
+  "id": "blue-braid-chibi",
+  "label": "蓝辫尖耳少女",
+  "styleBaseline": "silver-wolf-refined-dynamics",
+  "template": "silver-wolf",
+  "reference": "../design/sheet-v1.png",
+  "identityFeatures": [
+    "白蓝侧分短发及双呆毛",
+    "青蓝双辫",
+    "粉内侧尖耳",
+    "青绿眼睛",
+    "左侧圆形蓝徽章",
+    "左垂蓝帽",
+    "白色蓬袖水手上衣与蓝结",
+    "蓝袜白蓝厚底鞋及左侧花星挎包"
+  ],
+  "partStructure": [
+    {
+      "id": "hair",
+      "root": "头顶",
+      "end": "后发到颈根，面前发到下颌",
+      "geometry": "白色宽体素发片，蓝色内阴",
+      "motionGroup": "head",
+      "uncertainty": "后发推定"
+    },
+    {
+      "id": "braids",
+      "root": "耳下侧发内",
+      "end": "胸前",
+      "geometry": "相扣编织体块",
+      "motionGroup": "two bones per side"
+    },
+    {
+      "id": "sleeves",
+      "root": "肩",
+      "end": "腕外袖口",
+      "geometry": "中空四边截面蓬袖",
+      "motionGroup": "upper_arm/forearm/hand"
+    },
+    {
+      "id": "satchel",
+      "root": "右肩带绕背接左髋包",
+      "end": "现有长带尾",
+      "geometry": "立体包体、翻盖、表面花星纹样、开孔扣",
+      "motionGroup": "chest rigid follow",
+      "uncertainty": "背面绕带推定"
+    }
+  ],
+  "revisionState": {
+    "schemaVersion": 1,
+    "currentModel": {
+      "revision": "v3-arm-clearance-candidate",
+      "source": "character/model.mjs",
+      "model": "character/blue-braid-chibi-rigged.glb",
+      "preview": "../蓝辫-发束候选.html",
+      "previous": {
+        "revision": "v2-zfight",
+        "snapshot": "../../../work/blue-braid-arm-envelope/before"
+      }
+    },
+    "adoptedModel": null,
+    "requirements": [
+      {
+        "id": "source-character",
+        "part": "all",
+        "request": "用安装的安装包，为这个图的角色建模",
+        "source": "用户 2026-12-08 与 source.jpg",
+        "status": "active"
+      },
+      {
+        "id": "zfight-user",
+        "part": "report-listed-seams",
+        "request": "按 zfight-report A/B/C 顺序修，保持配色轮廓，不新增材质骨骼；六视角及Run/Wave各60帧验收",
+        "source": "用户 2026-12-08",
+        "status": "active"
+      },
+      {
+        "id": "front-hair-arm-clearance",
+        "part": "Braid_L/R front below shoulder",
+        "request": "先定义Run/Wave胶囊包络，再局部减薄1格、后移1格、发尾上提；肩线上方和其他头发不动；间隙至少0.085并逐帧复测",
+        "source": "用户 2026-12-08",
+        "status": "active"
+      },
+      {
+        "id": "wave-path-authorized",
+        "part": "Wave arms",
+        "request": "允许只调整Wave手臂路径，肩线上方头发完全不动",
+        "source": "用户明确回复“允许”，2026-12-08",
+        "status": "active"
+      }
+    ],
+    "decisions": [
+      {
+        "revision": "v1-final",
+        "parts": [
+          "all"
+        ],
+        "result": "pending",
+        "basis": "Technical and visual checks are not user aesthetic approval"
+      }
+    ],
+    "openIssues": [
+      {
+        "id": "wave-protected-root-conflict",
+        "part": "Braid_R above shoulder",
+        "issue": "Actual Wave intersects protected hair above y=1.9838093444 in all 60 frames; current permitted geometry scope cannot remove those intersections.",
+        "status": "resolved-in-candidate",
+        "suggestedScope": "Allow only Wave arm-path avoidance while preserving upper hair",
+        "evidence": "../evidence/arm-clearance/诊断结论.md",
+        "resolution": "Authorized Wave avoidance, no actual mesh contacts in 60 frames"
+      },
+      {
+        "id": "run-sleeve-protected-root",
+        "part": "Run sleeve shell vs Braid above shoulder",
+        "status": "awaiting-scope-clarification",
+        "issue": "Actual wide sleeve intersects protected upper braid in 48/60 Run frames although inner-arm capsule clearance >=0.085",
+        "proposedChange": "Keep Run swing amplitude, add measured rear bias0.30; not applied",
+        "report": "../evidence/arm-clearance/候选验收说明.md"
+      }
+    ],
+    "lastCheck": {
+      "revision": "v3-arm-clearance-candidate",
+      "result": "Wave passed, protected static pixels unchanged, symmetric678/678; whole acceptance failed on Run sleeve shell",
+      "reports": [
+        "../evidence/arm-clearance/clearance-validation.json",
+        "../evidence/arm-clearance/browser/validation.json",
+        "../evidence/arm-clearance/候选验收说明.md"
+      ]
+    }
+  },
+  "iteration": {
+    "changed": [
+      "Braid_L/R below shoulder",
+      "lower braid chest weights",
+      "authorized Wave arm path"
+    ],
+    "preserved": [
+      "other53 mesh geometry arrays",
+      "above-shoulder static shape and rendered pixels",
+      "palette",
+      "55 meshes",
+      "27 bones",
+      "Run production path"
+    ],
+    "affected": [
+      "braid length and thickness",
+      "Wave motion",
+      "Run remaining sleeve contact"
+    ]
+  },
+  "delivery": {
+    "mode": "final",
+    "status": "candidate-not-accepted; Run sleeve path authorization required",
+    "files": [
+      "../蓝辫尖耳少女.html",
+      "../蓝辫尖耳少女-dynamics.html",
+      "character/blue-braid-chibi-rigged.glb",
+      "character/blue-braid-chibi.glb"
+    ]
+  },
+  "expressions": {
+    "template": "v5-eight-neutral-blink",
+    "default": "Normal",
+    "autoBlink": true,
+    "paletteSource": "character/model.mjs palette.iris",
+    "runtime": "character/expressions.mjs",
+    "bakedInGlb": false
+  },
+  "accessories": {
+    "version": 1,
+    "palette": {},
+    "anchors": {},
+    "bones": [],
+    "dynamics": [],
+    "parts": []
+  },
+  "sleeveDesign": "白色连续套头上衣，肩袖相接，中段鼓起、袖口收拢的中空蓬袖",
+  "dynamics": {
+    "requiredByDefault": true,
+    "optOut": "Only explicit user request for static/no animation",
+    "selected": [
+      "双辫四骨",
+      "领结两带尾各一骨",
+      "帽尾一骨"
+    ],
+    "omitted": [
+      "刚性尖耳、圆徽章、包体、鞋",
+      "完整布料自碰撞",
+      "掉落专项"
+    ],
+    "targetCategories": [
+      2,
+      3
+    ],
+    "targetAddedBones": [
+      4,
+      8
+    ],
+    "requiredDelivery": [
+      "Basic animation",
+      "Character-appropriate secondary motion",
+      "Working runtime preview",
+      "Motion and settling validation"
+    ],
+    "status": "7 bones implemented; actual skin response and settling verified at 30/60/144 FPS",
+    "mode": "lightweight"
+  },
+  "limitations": [
+    "后发、兜帽与背面带路为推定",
+    "表情与附加动态在运行时代码中，未烘焙进 GLB",
+    "没有完整布料自碰撞或足底 IK"
+  ],
+  "inputReview": {
+    "route": "prepare_sheet",
+    "observations": [
+      "全身单角色插画",
+      "手臂屈曲且大袖遮挡",
+      "背面未显示"
+    ],
+    "dynamicsMode": "lightweight",
+    "source": {
+      "path": "source.jpg",
+      "sha256": "c8e8da0baec9c73ae8c44f8f2fd2e433b536e7ddd5fca79f6ea9a7cfe92f4c48"
+    },
+    "result": "ready",
+    "finalSheet": {
+      "path": "sheet-v1.png",
+      "sha256": "4871e5dfc23152e4e49a2f96ef4099f7312a6b9c9cdd3e58f4d10dfe5b72e85e"
+    }
+  },
+  "scopeReview": {
+    "kept": [
+      "白蓝侧分短发及双呆毛",
+      "青蓝双辫",
+      "粉内侧尖耳",
+      "青绿眼睛",
+      "左侧圆形蓝徽章",
+      "左垂蓝帽",
+      "白色蓬袖水手上衣与蓝结",
+      "蓝袜白蓝厚底鞋及左侧花星挎包"
+    ],
+    "excluded": [
+      "背景贴纸",
+      "饮料",
+      "小鸡",
+      "水果",
+      "签名",
+      "母版狼耳和尾巴",
+      "嘴部几何"
+    ],
+    "explicitlyRequestedProps": [],
+    "basis": "仅制作插画角色与原有穿戴包袋，默认空手"
+  }
+}

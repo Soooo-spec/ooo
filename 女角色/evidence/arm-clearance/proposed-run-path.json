@@ -1,0 +1,32 @@
+{
+  "appliedToProduction": false,
+  "originalSwingAmplitudeRadians": 0.46,
+  "originalSwingAmplitudeDegrees": 26.35605857601787,
+  "results": [
+    {
+      "rearDirectionBias": 0.3,
+      "poseFramePairsWithSleeveIntersection": 0,
+      "minArmCapsuleClearance": 0.13121722932525667
+    },
+    {
+      "rearDirectionBias": 0.35,
+      "poseFramePairsWithSleeveIntersection": 0,
+      "minArmCapsuleClearance": 0.1394726922406543
+    },
+    {
+      "rearDirectionBias": 0.4,
+      "poseFramePairsWithSleeveIntersection": 0,
+      "minArmCapsuleClearance": null
+    },
+    {
+      "rearDirectionBias": 0.45,
+      "poseFramePairsWithSleeveIntersection": 0,
+      "minArmCapsuleClearance": 0.2589907223214719
+    },
+    {
+      "rearDirectionBias": 0.5,
+      "poseFramePairsWithSleeveIntersection": 0,
+      "minArmCapsuleClearance": 0.27409201230647184
+    }
+  ]
+}

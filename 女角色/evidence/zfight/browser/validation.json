@@ -1,0 +1,2427 @@
+{
+  "static": [
+    {
+      "view": "front",
+      "distance": 9,
+      "near": 0.1,
+      "far": 100,
+      "zoom": 1,
+      "hash": "d159f66e",
+      "samePoseStable": true,
+      "silhouetteDifference": 0,
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "view": "front",
+      "distance": 90,
+      "near": 0.1,
+      "far": 100,
+      "zoom": 10,
+      "hash": "93d89766",
+      "samePoseStable": true,
+      "silhouetteDifference": 1287,
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "view": "45",
+      "distance": 9,
+      "near": 0.1,
+      "far": 100,
+      "zoom": 1,
+      "hash": "18faf466",
+      "samePoseStable": true,
+      "silhouetteDifference": 0,
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "view": "45",
+      "distance": 90,
+      "near": 0.1,
+      "far": 100,
+      "zoom": 10,
+      "hash": "d80993f1",
+      "samePoseStable": true,
+      "silhouetteDifference": 582,
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "view": "side",
+      "distance": 9,
+      "near": 0.1,
+      "far": 100,
+      "zoom": 1,
+      "hash": "3a737d2d",
+      "samePoseStable": true,
+      "silhouetteDifference": 0,
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "view": "side",
+      "distance": 90,
+      "near": 0.1,
+      "far": 100,
+      "zoom": 10,
+      "hash": "9b90fcef",
+      "samePoseStable": true,
+      "silhouetteDifference": 144,
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    }
+  ],
+  "animation": [
+    {
+      "action": "run",
+      "frames": [
+        {
+          "frame": 0,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "d4870196",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "61b7f681",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 1,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "6eab09fe",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "585796c",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 2,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "b732662c",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "4bad358a",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 3,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "bd1b23f7",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "d770ab5d",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 4,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "2acd9738",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "ac252f89",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 5,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "a5faa339",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "b7a2b1db",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 6,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "e956045d",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "c8a354ce",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 7,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "b8cfcac4",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "ea4cb4d3",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 8,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "4fa506f",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "c63be553",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 9,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "aabfe454",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "80466790",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 10,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "5c55a3c",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "fbb9c34d",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 11,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "5fa3a090",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "5583f1b1",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 12,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "e5feaa28",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "80a1908d",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 13,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "b918513c",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "342e8317",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 14,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "b0bc6a72",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "d0598c7c",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 15,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "88446ff2",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "9aed0ba1",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 16,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "c0c0598d",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "f05f7d52",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 17,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "1f00c94c",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "45973279",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 18,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "af69ef26",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "f7be165",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 19,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "173fa946",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "2f7fd739",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 20,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "c5374fcf",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "d0bfb677",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 21,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "71e72366",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "85aea15e",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 22,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "3f06b7a2",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "419ec48d",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 23,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "18aa97be",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "ade70508",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 24,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "52b2eb4c",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "8381607e",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 25,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "135233d2",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "cb3763f5",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 26,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "c740f69e",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "6b28e840",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 27,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "48be2476",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "21bc7f9b",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 28,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "37e2167",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "b55dd73f",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 29,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "9f8ccd84",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "4aaab13e",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 30,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "db866761",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "91a0d433",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 31,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "f255d3e5",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "8e21a0d0",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 32,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "554912b3",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "1e3b7d3",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 33,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "919294c5",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "ab95daf6",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 34,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "dadba7dd",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "3f021bd",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 35,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "961cf9e1",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "e8fe0248",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 36,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "76d0574c",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "74397ffc",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 37,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "b6873fde",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "64264597",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 38,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "ca2e07a3",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "6d275ae4",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 39,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "9f9ebc51",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "78f2d41f",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 40,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "bf8c9f94",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "5cfca447",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 41,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "6cf0992f",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "4fb01dba",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 42,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "e6b3d692",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "a2fe0948",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 43,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "a02889f3",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "9b379efe",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 44,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "250b2047",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "bbceabae",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 45,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "e91f7a47",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "26e2fc93",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 46,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "e5712c19",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "d10c746d",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 47,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "a4f96b95",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "e868015c",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 48,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "c1a91681",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "7c5148de",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 49,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "b6ec2d03",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "a40e170d",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 50,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "3922273a",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "6e147b62",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 51,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "517584f6",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "cd98f8a5",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 52,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "1d21846c",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "fd24f199",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 53,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "861674ad",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "2b76616a",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 54,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "56af8a61",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "ec239ba9",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 55,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "9f068ca3",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "7f10301c",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 56,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "ffb1a8d3",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "92027f6b",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 57,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "773624e9",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "2f37aebf",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 58,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "5f0fb386",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "6cd7fc0e",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 59,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "c8726161",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "4849d109",
+              "samePoseStable": true
+            }
+          }
+        }
+      ],
+      "changedPoseHashes": 60
+    },
+    {
+      "action": "wave",
+      "frames": [
+        {
+          "frame": 0,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "8a977cd3",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "904b118a",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 1,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "83349c6a",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "346d8234",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 2,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "4998c260",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "73d533e8",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 3,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "3d6d2de2",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "35ded351",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 4,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "fe5229ac",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "bfc0fc10",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 5,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "80ddbefe",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "26bcf9cc",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 6,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "c7952824",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "1de028c6",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 7,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "3f7f371a",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "a91643e6",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 8,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "d54f2a93",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "dc52061a",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 9,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "59d2e4c",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "18308186",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 10,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "73930a9f",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "a19848ea",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 11,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "8b2907e9",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "da03e53e",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 12,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "c880797e",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "601c982a",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 13,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "60007073",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "fdd059e7",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 14,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "8863a775",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "cf394d5b",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 15,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "3b02b766",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "e7703cb2",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 16,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "c0d51586",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "7c01d711",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 17,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "c99c0632",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "c030c7fb",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 18,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "864d4228",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "ba30b12d",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 19,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "392f9282",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "6e32a0b0",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 20,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "61496c90",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "f9a92fdf",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 21,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "580dd59",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "7452d7f7",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 22,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "ce6cc477",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "dc68e5bd",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 23,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "ef5915a7",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "9ad14ef0",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 24,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "d3d4fd3d",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "857eabc8",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 25,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "523fc",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "694525",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 26,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "41526ee2",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "75dfcfa6",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 27,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "e44ee627",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "d0571376",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 28,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "bcf4ead1",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "37a02341",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 29,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "3d66a3e0",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "7a270233",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 30,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "85c7e5f3",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "f868abe9",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 31,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "abb6e9fe",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "90ba0744",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 32,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "dc51e98f",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "da32b436",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 33,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "48c99e7a",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "8d53ca38",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 34,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "57aba310",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "981099c4",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 35,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "3a255892",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "85ac8ce9",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 36,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "1516f745",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "1e32e32",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 37,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "154cc502",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "d05522b6",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 38,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "329481",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "e9312fc2",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 39,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "6b1a745e",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "1b6650c0",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 40,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "175f6542",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "835d4f69",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 41,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "9e0fe262",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "41410f8e",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 42,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "e1ffc652",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "a268d25e",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 43,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "239cb947",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "7f2c4c32",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 44,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "1b60a449",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "30493cbc",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 45,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "65d58a68",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "883c94df",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 46,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "2430304c",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "2555d6e6",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 47,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "25c56a7e",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "390b25c6",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 48,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "42a05a76",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "4d54eca1",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 49,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "4e50c613",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "fe2fefc4",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 50,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "a9297410",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "681c11b3",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 51,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "b0644500",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "f784ec97",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 52,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "f1ae097f",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "399098be",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 53,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "9145acc9",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "81b17aaa",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 54,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "f4199d76",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "3fde7961",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 55,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "3406431",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "d480b95",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 56,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "613ab2cb",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "962aacaa",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 57,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "f4a6e7ee",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "23f8c09e",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 58,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "77734dbd",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "55b5eb4a",
+              "samePoseStable": true
+            }
+          }
+        },
+        {
+          "frame": 59,
+          "classes": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "shots": {
+            "near": {
+              "hash": "4496a3d7",
+              "samePoseStable": true
+            },
+            "far": {
+              "hash": "9156d36c",
+              "samePoseStable": true
+            }
+          }
+        }
+      ],
+      "changedPoseHashes": 60
+    }
+  ],
+  "gpu": {
+    "depthBits": 24,
+    "webglError": 0,
+    "policyChecks": [
+      {
+        "part": "CapBand",
+        "depthWrite": false,
+        "renderOrder": 30,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "Badge",
+        "depthWrite": false,
+        "renderOrder": 31,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "BowTail_L",
+        "depthWrite": false,
+        "renderOrder": 32,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "BowTail_R",
+        "depthWrite": false,
+        "renderOrder": 33,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "CapBand",
+        "depthWrite": false,
+        "renderOrder": 30,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "Badge",
+        "depthWrite": false,
+        "renderOrder": 31,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "BowTail_L",
+        "depthWrite": false,
+        "renderOrder": 32,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "BowTail_R",
+        "depthWrite": false,
+        "renderOrder": 33,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "CapBand",
+        "depthWrite": false,
+        "renderOrder": 30,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "Badge",
+        "depthWrite": false,
+        "renderOrder": 31,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "BowTail_L",
+        "depthWrite": false,
+        "renderOrder": 32,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "BowTail_R",
+        "depthWrite": false,
+        "renderOrder": 33,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "CapBand",
+        "depthWrite": false,
+        "renderOrder": 30,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "Badge",
+        "depthWrite": false,
+        "renderOrder": 31,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "BowTail_L",
+        "depthWrite": false,
+        "renderOrder": 32,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "BowTail_R",
+        "depthWrite": false,
+        "renderOrder": 33,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "CapBand",
+        "depthWrite": false,
+        "renderOrder": 30,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "Badge",
+        "depthWrite": false,
+        "renderOrder": 31,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "BowTail_L",
+        "depthWrite": false,
+        "renderOrder": 32,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "BowTail_R",
+        "depthWrite": false,
+        "renderOrder": 33,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "CapBand",
+        "depthWrite": false,
+        "renderOrder": 30,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "Badge",
+        "depthWrite": false,
+        "renderOrder": 31,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "BowTail_L",
+        "depthWrite": false,
+        "renderOrder": 32,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      },
+      {
+        "part": "BowTail_R",
+        "depthWrite": false,
+        "renderOrder": 33,
+        "material": "cc4654ab-e562-48c6-9172-238256386530"
+      }
+    ],
+    "allPolicyDrawsDisableDepthWrite": true,
+    "sharedMaterialRestored": true
+  },
+  "classesZero": true,
+  "stable": true,
+  "notes": [
+    "Actual packed HTML reloads the exported GLB. Camera distance 9/90 with zoom compensation for equal-size inspection; near=.1 far=100 unchanged for both distances.",
+    "All 120 production Run/Wave poses are scanned at original .999/.002 tolerances; both near/far render twice per pose.",
+    "Global unclassified contact candidates remain outside requested A/B/C scope and are not silently discarded."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "loadedFrom": "blue-braid-chibi-rigged.glb",
+  "threeRevision": "180",
+  "triangles": 3540,
+  "vertices": 7424,
+  "meshCount": 55,
+  "bones": 27,
+  "bindPoseError": 2.0412889516335756e-7,
+  "checks": [
+    {
+      "clip": "Idle",
+      "displacement": 0.02440191305561082,
+      "loopError": 0,
+      "pauseError": 0,
+      "resumeDelta": 0.01066064383436392
+    },
+    {
+      "clip": "Rig_Test",
+      "displacement": 0.6181545865289915,
+      "loopError": 0,
+      "pauseError": 0,
+      "resumeDelta": 0.29744790147291894
+    }
+  ],
+  "errors": [],
+  "numericPass": true,
+  "webglError": 0,
+  "pass": true
+}

@@ -1,0 +1,289 @@
+{
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "node": 56
+    },
+    {
+      "name": "hips",
+      "parent": 0,
+      "position": [
+        0,
+        1.1567554401435407,
+        0
+      ],
+      "node": 57
+    },
+    {
+      "name": "spine",
+      "parent": 1,
+      "position": [
+        0,
+        1.65,
+        0
+      ],
+      "node": 58
+    },
+    {
+      "name": "chest",
+      "parent": 2,
+      "position": [
+        0,
+        1.9838093444497609,
+        0
+      ],
+      "node": 59
+    },
+    {
+      "name": "neck",
+      "parent": 3,
+      "position": [
+        0,
+        2.26,
+        0
+      ],
+      "node": 60
+    },
+    {
+      "name": "head",
+      "parent": 4,
+      "position": [
+        0,
+        2.38,
+        0
+      ],
+      "node": 61
+    },
+    {
+      "name": "shoulder.L",
+      "parent": 3,
+      "position": [
+        0.25,
+        1.9838093444497609,
+        0
+      ],
+      "node": 62
+    },
+    {
+      "name": "upper_arm.L",
+      "parent": 6,
+      "position": [
+        0.3376605600478469,
+        1.9838093444497609,
+        0
+      ],
+      "node": 63
+    },
+    {
+      "name": "forearm.L",
+      "parent": 7,
+      "position": [
+        0.6808677548325359,
+        1.9838093444497609,
+        0
+      ],
+      "node": 64
+    },
+    {
+      "name": "hand.L",
+      "parent": 8,
+      "position": [
+        1.0431379760765551,
+        1.9838093444497609,
+        0
+      ],
+      "node": 65
+    },
+    {
+      "name": "thigh.L",
+      "parent": 1,
+      "position": [
+        0.22405460066985647,
+        1.1567554401435407,
+        0
+      ],
+      "node": 66
+    },
+    {
+      "name": "shin.L",
+      "parent": 10,
+      "position": [
+        0.22405460066985647,
+        0.6724725675598087,
+        0
+      ],
+      "node": 67
+    },
+    {
+      "name": "foot.L",
+      "parent": 11,
+      "position": [
+        0.22405460066985647,
+        0.09009184488038277,
+        0
+      ],
+      "node": 68
+    },
+    {
+      "name": "shoulder.R",
+      "parent": 3,
+      "position": [
+        -0.25,
+        1.9838093444497609,
+        0
+      ],
+      "node": 69
+    },
+    {
+      "name": "upper_arm.R",
+      "parent": 13,
+      "position": [
+        -0.3376605600478469,
+        1.9838093444497609,
+        0
+      ],
+      "node": 70
+    },
+    {
+      "name": "forearm.R",
+      "parent": 14,
+      "position": [
+        -0.6808677548325359,
+        1.9838093444497609,
+        0
+      ],
+      "node": 71
+    },
+    {
+      "name": "hand.R",
+      "parent": 15,
+      "position": [
+        -1.0431379760765551,
+        1.9838093444497609,
+        0
+      ],
+      "node": 72
+    },
+    {
+      "name": "thigh.R",
+      "parent": 1,
+      "position": [
+        -0.22405460066985647,
+        1.1567554401435407,
+        0
+      ],
+      "node": 73
+    },
+    {
+      "name": "shin.R",
+      "parent": 17,
+      "position": [
+        -0.22405460066985647,
+        0.6724725675598087,
+        0
+      ],
+      "node": 74
+    },
+    {
+      "name": "foot.R",
+      "parent": 18,
+      "position": [
+        -0.22405460066985647,
+        0.09009184488038277,
+        0
+      ],
+      "node": 75
+    },
+    {
+      "name": "braid_L_1",
+      "parent": 5,
+      "position": [
+        0.7,
+        2.465,
+        0.49
+      ],
+      "node": 76
+    },
+    {
+      "name": "braid_L_2",
+      "parent": 20,
+      "position": [
+        0.7,
+        2,
+        0.49
+      ],
+      "node": 77
+    },
+    {
+      "name": "bow_tail_L",
+      "parent": 3,
+      "position": [
+        0.161,
+        2.04,
+        0.49
+      ],
+      "node": 78
+    },
+    {
+      "name": "braid_R_1",
+      "parent": 5,
+      "position": [
+        -0.7,
+        2.465,
+        0.49
+      ],
+      "node": 79
+    },
+    {
+      "name": "braid_R_2",
+      "parent": 23,
+      "position": [
+        -0.7,
+        2,
+        0.49
+      ],
+      "node": 80
+    },
+    {
+      "name": "bow_tail_R",
+      "parent": 3,
+      "position": [
+        -0.161,
+        2.04,
+        0.49
+      ],
+      "node": 81
+    },
+    {
+      "name": "cap_tip",
+      "parent": 5,
+      "position": [
+        0.51,
+        3.74,
+        -0.34
+      ],
+      "node": 82
+    }
+  ],
+  "vertices": 7972,
+  "maxWeightError": 0,
+  "clips": [
+    {
+      "name": "Idle",
+      "tracks": 3,
+      "duration": 4
+    },
+    {
+      "name": "Rig_Test",
+      "tracks": 13,
+      "duration": 2
+    }
+  ],
+  "source": "blue-braid-chibi.glb; geometry and T-pose preserved"
+}

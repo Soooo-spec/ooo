@@ -1,0 +1,18 @@
+{
+  "route": "prepare_sheet",
+  "observations": [
+    "全身单角色插画",
+    "手臂屈曲且大袖遮挡",
+    "背面未显示"
+  ],
+  "dynamicsMode": "lightweight",
+  "source": {
+    "path": "source.jpg",
+    "sha256": "c8e8da0baec9c73ae8c44f8f2fd2e433b536e7ddd5fca79f6ea9a7cfe92f4c48"
+  },
+  "result": "ready",
+  "finalSheet": {
+    "path": "sheet-v1.png",
+    "sha256": "4871e5dfc23152e4e49a2f96ef4099f7312a6b9c9cdd3e58f4d10dfe5b72e85e"
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "source": "createCharacter()",
+  "triangles": 3492,
+  "tolerances": {
+    "normal": 0.001,
+    "plane": 0.002
+  },
+  "planeDistanceFormula": "abs(dot(A.normal,B.vertex)-A.d)",
+  "classes": {
+    "A": [
+      {
+        "pair": "Sleeve_L × Sleeve_R",
+        "count": 0
+      },
+      {
+        "pair": "Leg_L × Leg_R",
+        "count": 0
+      },
+      {
+        "pair": "Braid_L × Braid_R",
+        "count": 0
+      }
+    ],
+    "B": [
+      {
+        "pair": "Bow × Collar",
+        "count": 0
+      },
+      {
+        "pair": "Cap × Hair",
+        "count": 0
+      },
+      {
+        "pair": "Fringe × Hair",
+        "count": 0
+      },
+      {
+        "pair": "Cap × CapBand",
+        "count": 0
+      },
+      {
+        "pair": "Bodice × Collar",
+        "count": 0
+      },
+      {
+        "pair": "Hem × Shorts",
+        "count": 0
+      }
+    ],
+    "C": [
+      {
+        "pair": "Badge × Hair",
+        "count": 0
+      },
+      {
+        "pair": "Badge × Cap",
+        "count": 0
+      },
+      {
+        "pair": "CapBand × Fringe",
+        "count": 0
+      },
+      {
+        "pair": "Bow × BowTail_L",
+        "count": 12
+      },
+      {
+        "pair": "Bow × BowTail_R",
+        "count": 13
+      }
+    ]
+  },
+  "allPairs": {
+    "Braid_R × Head": {
+      "count": 14,
+      "sample": [
+        -0.723,
+        2.38,
+        -0.382
+      ]
+    },
+    "Braid_L × Head": {
+      "count": 14,
+      "sample": [
+        -0.723,
+        2.38,
+        -0.382
+      ]
+    },
+    "Collar × Head": {
+      "count": 6,
+      "sample": [
+        -0.723,
+        2.38,
+        -0.382
+      ]
+    },
+    "Collar × Hair": {
+      "count": 6,
+      "sample": [
+        -0.468,
+        2.295,
+        -0.553
+      ]
+    },
+    "Braid_R × Fringe": {
+      "count": 15,
+      "sample": [
+        -0.808,
+        2.465,
+        0.213
+      ]
+    },
+    "Braid_L × Fringe": {
+      "count": 10,
+      "sample": [
+        0.637,
+        2.465,
+        0.382
+      ]
+    },
+    "Collar × Neck": {
+      "count": 2,
+      "sample": [
+        -0.127,
+        2.465,
+        -0.127
+      ]
+    },
+    "Cap × Ears": {
+      "count": 7,
+      "sample": [
+        0.892,
+        3.06,
+        -0.127
+      ]
+    },
+    "Cap × Cowlick": {
+      "count": 34,
+      "sample": [
+        -0.127,
+        3.995,
+        0.298
+      ]
+    },
+    "Bodice × Hem": {
+      "count": 4,
+      "sample": [
+        -0.468,
+        1.105,
+        -0.382
+      ]
+    },
+    "Bag × Bodice": {
+      "count": 11,
+      "sample": [
+        0.468,
+        1.105,
+        -0.382
+      ]
+    },
+    "Bodice × BowTail_L": {
+      "count": 14,
+      "sample": [
+        -0.298,
+        1.19,
+        0.382
+      ]
+    },
+    "Bodice × BowTail_R": {
+      "count": 12,
+      "sample": [
+        -0.298,
+        1.19,
+        0.382
+      ]
+    },
+    "Bodice × Hood": {
+      "count": 4,
+      "sample": [
+        -0.382,
+        1.785,
+        -0.298
+      ]
+    },
+    "Collar × Hood": {
+      "count": 3,
+      "sample": [
+        -0.298,
+        2.04,
+        -0.468
+      ]
+    },
+    "Bow × BowTail_R": {
+      "count": 13,
+      "sample": [
+        -0.043,
+        1.955,
+        0.382
+      ]
+    },
+    "Bow × BowTail_L": {
+      "count": 12,
+      "sample": [
+        0.043,
+        1.955,
+        0.382
+      ]
+    },
+    "Bag × BagTail": {
+      "count": 3,
+      "sample": [
+        0.978,
+        0.935,
+        0.043
+      ]
+    },
+    "Leg_R × Sole_R": {
+      "count": 3,
+      "sample": [
+        -0.34,
+        0.09,
+        -0.116
+      ]
+    },
+    "Leg_R × Shoe_R": {
+      "count": 4,
+      "sample": [
+        -0.34,
+        0.09,
+        -0.116
+      ]
+    },
+    "Shoe_R × Sole_R": {
+      "count": 4,
+      "sample": [
+        -0.419,
+        0.09,
+        -0.19
+      ]
+    },
+    "ShoeBuckle_R × Shoe_R": {
+      "count": 2,
+      "sample": [
+        -0.404,
+        0.27,
+        -0.18
+      ]
+    },
+    "ShoeBand_R × Sock_R": {
+      "count": 4,
+      "sample": [
+        -0.414,
+        0.26,
+        0.12
+      ]
+    },
+    "ShoeBuckle_R × Sock_R": {
+      "count": 3,
+      "sample": [
+        -0.104,
+        0.27,
+        0.16
+      ]
+    },
+    "Leg_L × Sole_L": {
+      "count": 3,
+      "sample": [
+        0.108,
+        0.09,
+        -0.116
+      ]
+    },
+    "Leg_L × Shoe_L": {
+      "count": 4,
+      "sample": [
+        0.108,
+        0.09,
+        -0.116
+      ]
+    },
+    "Shoe_L × Sole_L": {
+      "count": 4,
+      "sample": [
+        0.029,
+        0.09,
+        -0.19
+      ]
+    },
+    "ShoeBuckle_L × Shoe_L": {
+      "count": 2,
+      "sample": [
+        0.044,
+        0.27,
+        -0.18
+      ]
+    },
+    "ShoeBand_L × Sock_L": {
+      "count": 4,
+      "sample": [
+        0.034,
+        0.26,
+        0.12
+      ]
+    },
+    "ShoeBuckle_L × Sock_L": {
+      "count": 3,
+      "sample": [
+        0.344,
+        0.27,
+        0.16
+      ]
+    },
+    "StrapBack0 × StrapBack1": {
+      "count": 3,
+      "sample": [
+        -0.316,
+        2.323,
+        -0.322
+      ]
+    },
+    "StrapBack2 × StrapBack3": {
+      "count": 4,
+      "sample": [
+        -0.048,
+        1.965,
+        -0.407
+      ]
+    },
+    "Buckle0 × Buckle1": {
+      "count": 4,
+      "sample": [
+        -0.011,
+        1.729,
+        0.479
+      ]
+    },
+    "Buckle0 × Buckle3": {
+      "count": 4,
+      "sample": [
+        -0.011,
+        1.729,
+        0.479
+      ]
+    },
+    "Buckle1 × Buckle2": {
+      "count": 4,
+      "sample": [
+        0.109,
+        1.796,
+        0.479
+      ]
+    },
+    "Buckle2 × Buckle3": {
+      "count": 4,
+      "sample": [
+        0.176,
+        1.671,
+        0.479
+      ]
+    }
+  },
+  "pass": false
+}

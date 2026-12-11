@@ -1,0 +1,1363 @@
+{
+  "staticChecks": [
+    {
+      "view": "front",
+      "protectedAboveShoulderChangedPixels": 0,
+      "maxChannelDifference": 0,
+      "cutY": 435
+    },
+    {
+      "view": "45",
+      "protectedAboveShoulderChangedPixels": 0,
+      "maxChannelDifference": 0,
+      "cutY": 435
+    },
+    {
+      "view": "side",
+      "protectedAboveShoulderChangedPixels": 0,
+      "maxChannelDifference": 0,
+      "cutY": 435
+    }
+  ],
+  "motion": [
+    {
+      "action": "run",
+      "frames": 60,
+      "minCapsuleClearance": 0.08945504796803896,
+      "framesWithActualCollision": 48,
+      "rows": [
+        {
+          "frame": 0,
+          "minimumCapsuleClearance": 0.1400053875208239,
+          "collisions": []
+        },
+        {
+          "frame": 1,
+          "minimumCapsuleClearance": 0.13222029626187173,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 8,
+              "first": {
+                "hairTriangle": 30,
+                "armTriangle": 20,
+                "point": [
+                  0.6153950016764856,
+                  1.9694894477517626,
+                  0.2550000250339508
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 2,
+          "minimumCapsuleClearance": 0.12398235008652278,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 24,
+              "first": {
+                "hairTriangle": 26,
+                "armTriangle": 20,
+                "point": [
+                  0.6055468844088887,
+                  1.9775158317692914,
+                  0.27526740867173394
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 3,
+          "minimumCapsuleClearance": 0.11571490876146526,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 60,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  0.5992711701973212,
+                  1.9838076613174616,
+                  0.29586219949023956
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 4,
+          "minimumCapsuleClearance": 0.10788819424226778,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 86,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  0.5707636298053317,
+                  2.0061241185592995,
+                  0.29555138687461174
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 5,
+          "minimumCapsuleClearance": 0.10097529654722656,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 106,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  0.573518719036432,
+                  2.007401704914236,
+                  0.2951549504492827
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 6,
+          "minimumCapsuleClearance": 0.09540885868235224,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 126,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 68,
+                "point": [
+                  0.4692483468320802,
+                  1.9979157053380123,
+                  0.3654802410109007
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 7,
+          "minimumCapsuleClearance": 0.09154362022186094,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 144,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 68,
+                "point": [
+                  0.4695114786324912,
+                  2.0011730412802367,
+                  0.36841880184697506
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 8,
+          "minimumCapsuleClearance": 0.08962791452616817,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 145,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 25,
+                "point": [
+                  0.46930839871083585,
+                  1.992836028556699,
+                  0.29463895709273685
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 9,
+          "minimumCapsuleClearance": 0.08978517895286728,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 141,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 25,
+                "point": [
+                  0.4695049315262276,
+                  1.9931039412834226,
+                  0.29432568386125685
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 10,
+          "minimumCapsuleClearance": 0.09200527429426378,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 135,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 25,
+                "point": [
+                  0.46969777192101686,
+                  1.9840513534505426,
+                  0.29401782704260543
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 11,
+          "minimumCapsuleClearance": 0.09614518423553506,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 126,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 68,
+                "point": [
+                  0.4704674978530762,
+                  1.9969416255418238,
+                  0.3650302400814004
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 12,
+          "minimumCapsuleClearance": 0.10193913883074004,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 104,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  0.5737943666182681,
+                  2.006858475820901,
+                  0.29249860091665214
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 13,
+          "minimumCapsuleClearance": 0.10901861676866317,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 84,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  0.5712435905792332,
+                  2.0054890921436703,
+                  0.2921562309189726
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 14,
+          "minimumCapsuleClearance": 0.11694230676135167,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 50,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  0.598847848319137,
+                  1.9838083753590006,
+                  0.2915152199670415
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 15,
+          "minimumCapsuleClearance": 0.12523469793538897,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 16,
+              "first": {
+                "hairTriangle": 26,
+                "armTriangle": 20,
+                "point": [
+                  0.605256007877082,
+                  1.9774820191062739,
+                  0.27354052919920147
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 16,
+          "minimumCapsuleClearance": 0.13342987244898344,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 8,
+              "first": {
+                "hairTriangle": 30,
+                "armTriangle": 20,
+                "point": [
+                  0.6152670278703206,
+                  1.969489447751763,
+                  0.2550000250339508
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 17,
+          "minimumCapsuleClearance": 0.13932164644367165,
+          "collisions": []
+        },
+        {
+          "frame": 18,
+          "minimumCapsuleClearance": 0.14377578547504202,
+          "collisions": []
+        },
+        {
+          "frame": 19,
+          "minimumCapsuleClearance": 0.13887760220672504,
+          "collisions": []
+        },
+        {
+          "frame": 20,
+          "minimumCapsuleClearance": 0.1310003105553468,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 10,
+              "first": {
+                "hairTriangle": 30,
+                "armTriangle": 20,
+                "point": [
+                  -0.615579225492189,
+                  1.9694894477517626,
+                  0.2550000250339508
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 21,
+          "minimumCapsuleClearance": 0.12272924685764006,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 24,
+              "first": {
+                "hairTriangle": 26,
+                "armTriangle": 20,
+                "point": [
+                  -0.6089312516947321,
+                  1.9756119325853705,
+                  0.26949420943966856
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 22,
+          "minimumCapsuleClearance": 0.1144974808504157,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 52,
+              "first": {
+                "hairTriangle": 22,
+                "armTriangle": 20,
+                "point": [
+                  -0.6029040372888188,
+                  1.9817345776967636,
+                  0.29710200841052975
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 23,
+          "minimumCapsuleClearance": 0.10677853059774597,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 88,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  -0.6045515240692724,
+                  1.9838099403309402,
+                  0.3068340384702686
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 24,
+          "minimumCapsuleClearance": 0.10004207513852656,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 116,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  -0.5708943943328488,
+                  2.0091047881752915,
+                  0.3066370850413171
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 25,
+          "minimumCapsuleClearance": 0.09471123574212434,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 130,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 72,
+                "point": [
+                  -0.46156938407353965,
+                  1.9942050974395276,
+                  0.3639704377768391
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 26,
+          "minimumCapsuleClearance": 0.09112632338530299,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 136,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 68,
+                "point": [
+                  -0.4613728047428215,
+                  2.0035513564916263,
+                  0.3644319599109973
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 27,
+          "minimumCapsuleClearance": 0.0895178170112996,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 142,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 68,
+                "point": [
+                  -0.4612132150146282,
+                  2.0048424056152028,
+                  0.36306310954763643
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 28,
+          "minimumCapsuleClearance": 0.08998937953055089,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 138,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 68,
+                "point": [
+                  -0.4610256311208315,
+                  2.0045336900858266,
+                  0.36362350529716275
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 29,
+          "minimumCapsuleClearance": 0.09251060905300804,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 138,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 68,
+                "point": [
+                  -0.46080101257750905,
+                  2.0026710421968934,
+                  0.3661603248434873
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 30,
+          "minimumCapsuleClearance": 0.09691913838415858,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 132,
+              "first": {
+                "hairTriangle": 4,
+                "armTriangle": 72,
+                "point": [
+                  -0.46138541802019534,
+                  1.9827887987713901,
+                  0.3602999634250391
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 31,
+          "minimumCapsuleClearance": 0.10293221328497651,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 100,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  -0.5691677472424697,
+                  2.008781131375392,
+                  0.30862735755457293
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 32,
+          "minimumCapsuleClearance": 0.11016821110302735,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 82,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  -0.6019257552432895,
+                  1.9838095632763777,
+                  0.3095390801410706
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 33,
+          "minimumCapsuleClearance": 0.11817803203421648,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 44,
+              "first": {
+                "hairTriangle": 26,
+                "armTriangle": 20,
+                "point": [
+                  -0.6110541457996678,
+                  1.9756119942798671,
+                  0.2696861501874528
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 34,
+          "minimumCapsuleClearance": 0.12648474579934535,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 14,
+              "first": {
+                "hairTriangle": 26,
+                "armTriangle": 20,
+                "point": [
+                  -0.6076454114126757,
+                  1.9756120151240346,
+                  0.26969608595417904
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 35,
+          "minimumCapsuleClearance": 0.13462773682352733,
+          "collisions": []
+        },
+        {
+          "frame": 36,
+          "minimumCapsuleClearance": 0.1422056638037595,
+          "collisions": []
+        },
+        {
+          "frame": 37,
+          "minimumCapsuleClearance": 0.13933304942654715,
+          "collisions": []
+        },
+        {
+          "frame": 38,
+          "minimumCapsuleClearance": 0.13407297238337876,
+          "collisions": []
+        },
+        {
+          "frame": 39,
+          "minimumCapsuleClearance": 0.12785814476241233,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 10,
+              "first": {
+                "hairTriangle": 30,
+                "armTriangle": 20,
+                "point": [
+                  0.6126862547632785,
+                  1.9716531009148317,
+                  0.2596645957221279
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 40,
+          "minimumCapsuleClearance": 0.12103769222066615,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 42,
+              "first": {
+                "hairTriangle": 22,
+                "armTriangle": 20,
+                "point": [
+                  0.6003248450167648,
+                  1.9817337144486031,
+                  0.27983631975337914
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 41,
+          "minimumCapsuleClearance": 0.11329166723634568,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 70,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  0.5719010921593798,
+                  2.003809077180823,
+                  0.2842425750162303
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 42,
+          "minimumCapsuleClearance": 0.10569119166761562,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 86,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  0.574441529154084,
+                  2.005036525092268,
+                  0.2840113380211465
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 43,
+          "minimumCapsuleClearance": 0.09914082262230431,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 126,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 68,
+                "point": [
+                  0.47631687946709295,
+                  1.9926828515711106,
+                  0.3631832612265522
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 44,
+          "minimumCapsuleClearance": 0.09405333406884894,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 141,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 25,
+                "point": [
+                  0.4745582132522699,
+                  1.9993792389676863,
+                  0.2861066314240473
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 45,
+          "minimumCapsuleClearance": 0.09075399553260063,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 139,
+              "first": {
+                "hairTriangle": 2,
+                "armTriangle": 68,
+                "point": [
+                  0.47663914966994225,
+                  1.999837633483763,
+                  0.3683339599433397
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 46,
+          "minimumCapsuleClearance": 0.08945504796803896,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 145,
+              "first": {
+                "hairTriangle": 2,
+                "armTriangle": 68,
+                "point": [
+                  0.4766826107106462,
+                  2.000735796277353,
+                  0.3663774744680075
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 47,
+          "minimumCapsuleClearance": 0.09024021665092477,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 143,
+              "first": {
+                "hairTriangle": 2,
+                "armTriangle": 68,
+                "point": [
+                  0.4767932217784228,
+                  2.0001487310713957,
+                  0.36747610182838186
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 48,
+          "minimumCapsuleClearance": 0.09305888423634792,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 137,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 25,
+                "point": [
+                  0.47481605460138837,
+                  2.0052157307137155,
+                  0.2856785262782653
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 49,
+          "minimumCapsuleClearance": 0.09772959362158448,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 127,
+              "first": {
+                "hairTriangle": 3,
+                "armTriangle": 25,
+                "point": [
+                  0.4748728468069554,
+                  1.9838864147596935,
+                  0.2855840905292836
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 50,
+          "minimumCapsuleClearance": 0.10395309316498533,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 98,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  0.5753761390641685,
+                  2.0052456039745903,
+                  0.28295359322809804
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 51,
+          "minimumCapsuleClearance": 0.11133537218624204,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 82,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  0.5727855626128004,
+                  2.0039279825108802,
+                  0.2829315087740159
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 52,
+          "minimumCapsuleClearance": 0.11858518165747775,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 48,
+              "first": {
+                "hairTriangle": 20,
+                "armTriangle": 20,
+                "point": [
+                  0.5981193944060907,
+                  1.9838092834291123,
+                  0.28220389516628036
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 53,
+          "minimumCapsuleClearance": 0.12537582208814904,
+          "collisions": [
+            {
+              "part": "Braid_L",
+              "against": "Sleeve_L",
+              "count": 14,
+              "first": {
+                "hairTriangle": 26,
+                "armTriangle": 20,
+                "point": [
+                  0.6073740929044034,
+                  1.975611916519628,
+                  0.2682337351390498
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 54,
+          "minimumCapsuleClearance": 0.13165556679621085,
+          "collisions": []
+        },
+        {
+          "frame": 55,
+          "minimumCapsuleClearance": 0.13707328423191664,
+          "collisions": []
+        },
+        {
+          "frame": 56,
+          "minimumCapsuleClearance": 0.14137532520811455,
+          "collisions": []
+        },
+        {
+          "frame": 57,
+          "minimumCapsuleClearance": 0.13657177130272122,
+          "collisions": []
+        },
+        {
+          "frame": 58,
+          "minimumCapsuleClearance": 0.12853454014673846,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 10,
+              "first": {
+                "hairTriangle": 30,
+                "armTriangle": 20,
+                "point": [
+                  -0.6161142449217788,
+                  1.969489447751763,
+                  0.2550000250339508
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "frame": 59,
+          "minimumCapsuleClearance": 0.12022707175705569,
+          "collisions": [
+            {
+              "part": "Braid_R",
+              "against": "Sleeve_R",
+              "count": 34,
+              "first": {
+                "hairTriangle": 26,
+                "armTriangle": 20,
+                "point": [
+                  -0.610009539902475,
+                  1.975611924047178,
+                  0.2698672773021287
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "action": "wave",
+      "frames": 60,
+      "minCapsuleClearance": 0.14024111287413063,
+      "framesWithActualCollision": 0,
+      "rows": [
+        {
+          "frame": 0,
+          "minimumCapsuleClearance": 0.14687721350914082,
+          "collisions": []
+        },
+        {
+          "frame": 1,
+          "minimumCapsuleClearance": 0.14669366668662756,
+          "collisions": []
+        },
+        {
+          "frame": 2,
+          "minimumCapsuleClearance": 0.146510685305238,
+          "collisions": []
+        },
+        {
+          "frame": 3,
+          "minimumCapsuleClearance": 0.14632823930604497,
+          "collisions": []
+        },
+        {
+          "frame": 4,
+          "minimumCapsuleClearance": 0.14614575225931623,
+          "collisions": []
+        },
+        {
+          "frame": 5,
+          "minimumCapsuleClearance": 0.14596514793923945,
+          "collisions": []
+        },
+        {
+          "frame": 6,
+          "minimumCapsuleClearance": 0.14578450794743128,
+          "collisions": []
+        },
+        {
+          "frame": 7,
+          "minimumCapsuleClearance": 0.1456051831504899,
+          "collisions": []
+        },
+        {
+          "frame": 8,
+          "minimumCapsuleClearance": 0.14542717689382914,
+          "collisions": []
+        },
+        {
+          "frame": 9,
+          "minimumCapsuleClearance": 0.14524914129933672,
+          "collisions": []
+        },
+        {
+          "frame": 10,
+          "minimumCapsuleClearance": 0.14507454207593753,
+          "collisions": []
+        },
+        {
+          "frame": 11,
+          "minimumCapsuleClearance": 0.14489980464218258,
+          "collisions": []
+        },
+        {
+          "frame": 12,
+          "minimumCapsuleClearance": 0.1447272995340638,
+          "collisions": []
+        },
+        {
+          "frame": 13,
+          "minimumCapsuleClearance": 0.14455688300152972,
+          "collisions": []
+        },
+        {
+          "frame": 14,
+          "minimumCapsuleClearance": 0.1443864380993953,
+          "collisions": []
+        },
+        {
+          "frame": 15,
+          "minimumCapsuleClearance": 0.14422091817244162,
+          "collisions": []
+        },
+        {
+          "frame": 16,
+          "minimumCapsuleClearance": 0.14405537566813528,
+          "collisions": []
+        },
+        {
+          "frame": 17,
+          "minimumCapsuleClearance": 0.14389264445606545,
+          "collisions": []
+        },
+        {
+          "frame": 18,
+          "minimumCapsuleClearance": 0.14373272790364003,
+          "collisions": []
+        },
+        {
+          "frame": 19,
+          "minimumCapsuleClearance": 0.14357279523405223,
+          "collisions": []
+        },
+        {
+          "frame": 20,
+          "minimumCapsuleClearance": 0.14341919754986673,
+          "collisions": []
+        },
+        {
+          "frame": 21,
+          "minimumCapsuleClearance": 0.14326548880939108,
+          "collisions": []
+        },
+        {
+          "frame": 22,
+          "minimumCapsuleClearance": 0.14311540714993223,
+          "collisions": []
+        },
+        {
+          "frame": 23,
+          "minimumCapsuleClearance": 0.142968825176203,
+          "collisions": []
+        },
+        {
+          "frame": 24,
+          "minimumCapsuleClearance": 0.1428222292169448,
+          "collisions": []
+        },
+        {
+          "frame": 25,
+          "minimumCapsuleClearance": 0.14268326598912298,
+          "collisions": []
+        },
+        {
+          "frame": 26,
+          "minimumCapsuleClearance": 0.14254429386821346,
+          "collisions": []
+        },
+        {
+          "frame": 27,
+          "minimumCapsuleClearance": 0.1424094342433078,
+          "collisions": []
+        },
+        {
+          "frame": 28,
+          "minimumCapsuleClearance": 0.14227868964708676,
+          "collisions": []
+        },
+        {
+          "frame": 29,
+          "minimumCapsuleClearance": 0.14214794144710166,
+          "collisions": []
+        },
+        {
+          "frame": 30,
+          "minimumCapsuleClearance": 0.1420259954533253,
+          "collisions": []
+        },
+        {
+          "frame": 31,
+          "minimumCapsuleClearance": 0.14190396814679848,
+          "collisions": []
+        },
+        {
+          "frame": 32,
+          "minimumCapsuleClearance": 0.14178671251331146,
+          "collisions": []
+        },
+        {
+          "frame": 33,
+          "minimumCapsuleClearance": 0.14167412413315103,
+          "collisions": []
+        },
+        {
+          "frame": 34,
+          "minimumCapsuleClearance": 0.14156153213836123,
+          "collisions": []
+        },
+        {
+          "frame": 35,
+          "minimumCapsuleClearance": 0.14145875301424907,
+          "collisions": []
+        },
+        {
+          "frame": 36,
+          "minimumCapsuleClearance": 0.1413559737619098,
+          "collisions": []
+        },
+        {
+          "frame": 37,
+          "minimumCapsuleClearance": 0.1412583231389611,
+          "collisions": []
+        },
+        {
+          "frame": 38,
+          "minimumCapsuleClearance": 0.14116580266606019,
+          "collisions": []
+        },
+        {
+          "frame": 39,
+          "minimumCapsuleClearance": 0.14107328582276965,
+          "collisions": []
+        },
+        {
+          "frame": 40,
+          "minimumCapsuleClearance": 0.14099142483695795,
+          "collisions": []
+        },
+        {
+          "frame": 41,
+          "minimumCapsuleClearance": 0.14090951192896448,
+          "collisions": []
+        },
+        {
+          "frame": 42,
+          "minimumCapsuleClearance": 0.14083318192956387,
+          "collisions": []
+        },
+        {
+          "frame": 43,
+          "minimumCapsuleClearance": 0.1407623599669465,
+          "collisions": []
+        },
+        {
+          "frame": 44,
+          "minimumCapsuleClearance": 0.14069154034291068,
+          "collisions": []
+        },
+        {
+          "frame": 45,
+          "minimumCapsuleClearance": 0.1406320299909146,
+          "collisions": []
+        },
+        {
+          "frame": 46,
+          "minimumCapsuleClearance": 0.14057252352337393,
+          "collisions": []
+        },
+        {
+          "frame": 47,
+          "minimumCapsuleClearance": 0.14051880174984452,
+          "collisions": []
+        },
+        {
+          "frame": 48,
+          "minimumCapsuleClearance": 0.1404708643753649,
+          "collisions": []
+        },
+        {
+          "frame": 49,
+          "minimumCapsuleClearance": 0.14042293182115226,
+          "collisions": []
+        },
+        {
+          "frame": 50,
+          "minimumCapsuleClearance": 0.14038676692608307,
+          "collisions": []
+        },
+        {
+          "frame": 51,
+          "minimumCapsuleClearance": 0.14035057688989291,
+          "collisions": []
+        },
+        {
+          "frame": 52,
+          "minimumCapsuleClearance": 0.14032039060010718,
+          "collisions": []
+        },
+        {
+          "frame": 53,
+          "minimumCapsuleClearance": 0.1402961666595081,
+          "collisions": []
+        },
+        {
+          "frame": 54,
+          "minimumCapsuleClearance": 0.14027194432536114,
+          "collisions": []
+        },
+        {
+          "frame": 55,
+          "minimumCapsuleClearance": 0.1402597435817349,
+          "collisions": []
+        },
+        {
+          "frame": 56,
+          "minimumCapsuleClearance": 0.1402475428665447,
+          "collisions": []
+        },
+        {
+          "frame": 57,
+          "minimumCapsuleClearance": 0.1402413775147471,
+          "collisions": []
+        },
+        {
+          "frame": 58,
+          "minimumCapsuleClearance": 0.14024124566991705,
+          "collisions": []
+        },
+        {
+          "frame": 59,
+          "minimumCapsuleClearance": 0.14024111287413063,
+          "collisions": []
+        }
+      ]
+    }
+  ],
+  "webglError": 0,
+  "paletteUnchanged": true,
+  "geometryLoadedFromActualGlb": true
+}

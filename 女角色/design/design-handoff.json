@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "character_id": "blue-braid-chibi",
+  "phase": "standardized",
+  "status": "ready",
+  "source_image": {
+    "path": "source.jpg",
+    "sha256": "c8e8da0baec9c73ae8c44f8f2fd2e433b536e7ddd5fca79f6ea9a7cfe92f4c48"
+  },
+  "style_master": {
+    "path": "style-master.png",
+    "sha256": "dff60879bfbdf1a74b0c9f006fad2302d8ca8ed5d744cd369660f9116cbe3550"
+  },
+  "final_sheet": {
+    "path": "sheet-v1.png",
+    "sha256": "4871e5dfc23152e4e49a2f96ef4099f7312a6b9c9cdd3e58f4d10dfe5b72e85e"
+  },
+  "views": [
+    "front",
+    "left",
+    "back",
+    "front-three-quarter"
+  ],
+  "identity_anchors": [
+    "白蓝侧分短发及双呆毛",
+    "青蓝双辫",
+    "粉内侧尖耳",
+    "青绿眼睛",
+    "左侧圆形蓝徽章",
+    "左垂蓝帽",
+    "白色蓬袖水手上衣与蓝结",
+    "蓝袜白蓝厚底鞋及左侧花星挎包"
+  ],
+  "inferred_details": [
+    "帽子背面与短后发",
+    "白色兜帽及蓝水手后领",
+    "包带背面绕行"
+  ],
+  "review": [
+    {
+      "check": "body",
+      "result": "pass",
+      "evidence": "眼线、下巴及身段接近固定母版；蓬袖遮挡肘肩，精确关节位置 unverified"
+    },
+    {
+      "check": "pose_camera",
+      "result": "pass",
+      "evidence": "正、左纯侧、背、左前斜视单排，站姿一致"
+    },
+    {
+      "check": "identity",
+      "result": "pass",
+      "evidence": "八项身份锚点保留；左帽、徽章与包位置兼容，无原母版红白服装泄漏"
+    },
+    {
+      "check": "structure",
+      "result": "pass",
+      "evidence": "辫子、袖口、领结、帽与包带连接可读；背面为设计推定"
+    },
+    {
+      "check": "layout_material",
+      "result": "pass",
+      "evidence": "深蓝背景、完整四列，无标签、地板或贴纸"
+    }
+  ],
+  "unresolved": [],
+  "scopeReview": {
+    "kept": [
+      "白蓝侧分短发及双呆毛",
+      "青蓝双辫",
+      "粉内侧尖耳",
+      "青绿眼睛",
+      "左侧圆形蓝徽章",
+      "左垂蓝帽",
+      "白色蓬袖水手上衣与蓝结",
+      "蓝袜白蓝厚底鞋及左侧花星挎包"
+    ],
+    "excluded": [
+      "背景贴纸",
+      "饮料",
+      "小鸡",
+      "水果",
+      "签名",
+      "母版狼耳和尾巴",
+      "嘴部几何"
+    ],
+    "explicitlyRequestedProps": [],
+    "basis": "仅制作插画角色与原有穿戴包袋，默认空手"
+  },
+  "model_target": "voxel-silver-wolf-refined-dynamics",
+  "model_notes": [
+    "体素表达与三维母版比例，非平滑设定图的逐面复制",
+    "模型无嘴；表情复用 v5 模板"
+  ]
+}

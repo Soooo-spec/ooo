@@ -1,0 +1,14 @@
+{
+  "name": "blue-braid-chibi-voxel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node character/export.mjs && node character/rig-export.mjs",
+    "test:expressions": "node character/test-expressions.mjs",
+    "start": "node character/server.mjs",
+    "test": "node character/test-model.mjs && node character/test-expressions.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}

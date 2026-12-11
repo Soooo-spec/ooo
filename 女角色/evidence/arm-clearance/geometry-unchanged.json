@@ -1,0 +1,14 @@
+{
+  "allUnchanged": true,
+  "files": {
+    "model/character/model.mjs": true,
+    "model/character/rig-export.mjs": true,
+    "model/character/hair-physics.mjs": true,
+    "model/character/rig-viewer.mjs": true,
+    "model/character-spec.json": true,
+    "model/character/blue-braid-chibi.glb": true,
+    "model/character/blue-braid-chibi-rigged.glb": true,
+    "蓝辫尖耳少女.html": true,
+    "蓝辫尖耳少女-dynamics.html": true
+  }
+}
