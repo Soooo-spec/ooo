@@ -1,0 +1,55 @@
+{
+  "pass": true,
+  "sourceSHA256": "8de7ec891721c63854b2dd140db40b867c5549cf7a40e97fae11aeb0bda29d3f",
+  "results": {
+    "anger": {
+      "z": 0.8274999856948853,
+      "expected": 0.8275000047683716,
+      "clearance": 0.02,
+      "xyPatternColorAndIndicesUnchanged": true,
+      "sharedMaterial": true,
+      "depthTest": true,
+      "depthWriteDuringDraw": false,
+      "restoredDepthWrite": true,
+      "renderOrder": 6
+    },
+    "sweat": {
+      "z": 0.8274999856948853,
+      "expected": 0.8275000047683716,
+      "clearance": 0.02,
+      "xyPatternColorAndIndicesUnchanged": true,
+      "sharedMaterial": true,
+      "depthTest": true,
+      "depthWriteDuringDraw": false,
+      "restoredDepthWrite": true,
+      "renderOrder": 6
+    },
+    "spark": {
+      "z": 0.8274999856948853,
+      "expected": 0.8275000047683716,
+      "clearance": 0.02,
+      "xyPatternColorAndIndicesUnchanged": true,
+      "sharedMaterial": true,
+      "depthTest": true,
+      "depthWriteDuringDraw": false,
+      "restoredDepthWrite": true,
+      "renderOrder": 6
+    }
+  },
+  "materialsBefore": 1,
+  "materialsAfter": 1,
+  "addedMaterials": 0,
+  "addedBones": 0,
+  "checks": [
+    "Indexed and non-indexed hair",
+    "Greedy face with no vertices inside region",
+    "Only +Z triangles",
+    "Outside region excluded",
+    "No-hair fallback 0.554",
+    "Original symbol XY, colors, indices and outline unchanged",
+    "Other layers retain XYZ",
+    "Eye/blink templates and iris palette unchanged",
+    "Shared material restored after emblem draw"
+  ],
+  "limit": "An unchanged front-facing plane has zero projected area at exact orthographic side view; no billboard or depthTest bypass was introduced."
+}

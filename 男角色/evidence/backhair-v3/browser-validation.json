@@ -1,0 +1,239 @@
+{
+  "revision": "flower-fairy-v3-backhair",
+  "records": [
+    {
+      "view": "front",
+      "stable": true,
+      "frameHashes": [
+        "b010086e",
+        "b010086e",
+        "b010086e",
+        "b010086e",
+        "b010086e",
+        "b010086e"
+      ]
+    },
+    {
+      "view": "side",
+      "stable": true,
+      "frameHashes": [
+        "a762a6fa",
+        "a762a6fa",
+        "a762a6fa",
+        "a762a6fa",
+        "a762a6fa",
+        "a762a6fa"
+      ]
+    },
+    {
+      "view": "back",
+      "stable": true,
+      "frameHashes": [
+        "ec59bfc6",
+        "ec59bfc6",
+        "ec59bfc6",
+        "ec59bfc6",
+        "ec59bfc6",
+        "ec59bfc6"
+      ]
+    },
+    {
+      "view": "three",
+      "stable": true,
+      "frameHashes": [
+        "2dfa211d",
+        "2dfa211d",
+        "2dfa211d",
+        "2dfa211d",
+        "2dfa211d",
+        "2dfa211d"
+      ]
+    },
+    {
+      "view": "back-close",
+      "stable": true,
+      "frameHashes": [
+        "f9096b9f",
+        "f9096b9f",
+        "f9096b9f",
+        "f9096b9f",
+        "f9096b9f",
+        "f9096b9f"
+      ]
+    },
+    {
+      "view": "back-elev-minus85",
+      "stable": true,
+      "frameHashes": [
+        "54b1b975",
+        "54b1b975",
+        "54b1b975",
+        "54b1b975",
+        "54b1b975",
+        "54b1b975"
+      ]
+    },
+    {
+      "view": "back-elev-minus60",
+      "stable": true,
+      "frameHashes": [
+        "4b545de3",
+        "4b545de3",
+        "4b545de3",
+        "4b545de3",
+        "4b545de3",
+        "4b545de3"
+      ]
+    },
+    {
+      "view": "back-elev-minus30",
+      "stable": true,
+      "frameHashes": [
+        "1d6c3428",
+        "1d6c3428",
+        "1d6c3428",
+        "1d6c3428",
+        "1d6c3428",
+        "1d6c3428"
+      ]
+    },
+    {
+      "view": "back-elev-plus30",
+      "stable": true,
+      "frameHashes": [
+        "200e3a8b",
+        "200e3a8b",
+        "200e3a8b",
+        "200e3a8b",
+        "200e3a8b",
+        "200e3a8b"
+      ]
+    },
+    {
+      "view": "back-elev-plus60",
+      "stable": true,
+      "frameHashes": [
+        "5ab1572e",
+        "5ab1572e",
+        "5ab1572e",
+        "5ab1572e",
+        "5ab1572e",
+        "5ab1572e"
+      ]
+    },
+    {
+      "view": "back-elev-plus85",
+      "stable": true,
+      "frameHashes": [
+        "629de740",
+        "629de740",
+        "629de740",
+        "629de740",
+        "629de740",
+        "629de740"
+      ]
+    },
+    {
+      "view": "turn-left",
+      "stable": true,
+      "frameHashes": [
+        "ae593cb7",
+        "ae593cb7",
+        "ae593cb7",
+        "ae593cb7",
+        "ae593cb7",
+        "ae593cb7"
+      ]
+    },
+    {
+      "view": "turn-right",
+      "stable": true,
+      "frameHashes": [
+        "75dbabc4",
+        "75dbabc4",
+        "75dbabc4",
+        "75dbabc4",
+        "75dbabc4",
+        "75dbabc4"
+      ]
+    },
+    {
+      "view": "run-0",
+      "stable": true,
+      "frameHashes": [
+        "4c570f73",
+        "4c570f73",
+        "4c570f73",
+        "4c570f73",
+        "4c570f73",
+        "4c570f73"
+      ]
+    },
+    {
+      "view": "run-1",
+      "stable": true,
+      "frameHashes": [
+        "40141cbd",
+        "40141cbd",
+        "40141cbd",
+        "40141cbd",
+        "40141cbd",
+        "40141cbd"
+      ]
+    },
+    {
+      "view": "run-2",
+      "stable": true,
+      "frameHashes": [
+        "4c570f73",
+        "4c570f73",
+        "4c570f73",
+        "4c570f73",
+        "4c570f73",
+        "4c570f73"
+      ]
+    },
+    {
+      "view": "run-3",
+      "stable": true,
+      "frameHashes": [
+        "18a65a6e",
+        "18a65a6e",
+        "18a65a6e",
+        "18a65a6e",
+        "18a65a6e",
+        "18a65a6e"
+      ]
+    },
+    {
+      "view": "front-before",
+      "stable": true,
+      "frameHashes": [
+        "b010086e",
+        "b010086e",
+        "b010086e",
+        "b010086e",
+        "b010086e",
+        "b010086e"
+      ]
+    },
+    {
+      "view": "back-before",
+      "stable": true,
+      "frameHashes": [
+        "10cc7906",
+        "10cc7906",
+        "10cc7906",
+        "10cc7906",
+        "10cc7906",
+        "10cc7906"
+      ]
+    }
+  ],
+  "frontChangedPixels": 0,
+  "frontPixelIdentical": true,
+  "webglError": 0,
+  "stable": true,
+  "viewAngles": "orthographic rear elevation -85,-60,-30,0,30,60,85 degrees; head yaw +/-60; four production run phases",
+  "scope": "Actual current GLB with current runtime and unchanged material; quantitative coverage/clearance in backhair-validation.json"
+}

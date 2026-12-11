@@ -1,0 +1,119 @@
+{
+  "pass": true,
+  "sourceSHA256": "8de7ec891721c63854b2dd140db40b867c5549cf7a40e97fae11aeb0bda29d3f",
+  "before": {
+    "triangles": 8820,
+    "meshes": 28
+  },
+  "after": {
+    "triangles": 8824,
+    "meshes": 29
+  },
+  "materialsBefore": 1,
+  "materialsAfter": 1,
+  "bonesBefore": 28,
+  "bonesAfter": 28,
+  "backHair": {
+    "bounds": {
+      "min": [
+        -0.8075000047683716,
+        2.380000114440918,
+        -0.8075000047683716
+      ],
+      "max": [
+        0.8075000047683716,
+        3.994999885559082,
+        -0.042500000447034836
+      ]
+    },
+    "triangles": 480,
+    "allWeights": "head:1",
+    "independentBones": 0,
+    "physics": "hair-physics.mjs unchanged; BackHair not referenced",
+    "rearShellThickness": 0.085,
+    "minRearSkullGap": 0.08499997854232788,
+    "rearGapSamples": 59,
+    "napeY": 2.38,
+    "neckRibbonGap": 0.08,
+    "jacketUpperEdgeGap": 0.19
+  },
+  "seam": {
+    "openVoxelBoundaryEdges": 0,
+    "sharedBackHairHairUnitEdges": 59,
+    "sharedSeamLength": 5.015000000000001,
+    "method": "Triangle edge boundaries split into .085 voxel segments; all head-part boundaries cancel; BackHair and existing side/crown Hair share exact boundary segments."
+  },
+  "preservedMeshes": [
+    "Bodice",
+    "Jacket",
+    "Collar",
+    "NeckRibbon",
+    "Waistband",
+    "PantsTop",
+    "Arm_R",
+    "Sleeve_R",
+    "Pants_R",
+    "Sole_R",
+    "Shoe_R",
+    "Arm_L",
+    "Sleeve_L",
+    "Pants_L",
+    "Sole_L",
+    "Shoe_L",
+    "Flower_L",
+    "Flower_R",
+    "Flower_Front",
+    "Vine_L",
+    "Vine_R",
+    "Vine_Front",
+    "Face",
+    "Fringe",
+    "Neck",
+    "HumanEars"
+  ],
+  "frontChecks": 600,
+  "rearCoverage": {
+    "targetPoints": 187,
+    "rays": 58905,
+    "skinHits": 0,
+    "yawDegrees": [
+      -60,
+      60
+    ],
+    "yawStep": 15,
+    "elevationDegrees": [
+      -85,
+      85
+    ],
+    "elevationStep": 5,
+    "excluded": "central neck-joint opening: |x|<=.2125 and z>=-.2125; this is neck attachment, not rear scalp"
+  },
+  "motion": {
+    "poses": 64,
+    "minClearance": 0.0298000229196525,
+    "limitingPose": {
+      "label": "head yaw 30 pitch -20",
+      "part": "Neck"
+    },
+    "obstacles": [
+      "Neck",
+      "Collar",
+      "NeckRibbon",
+      "Jacket"
+    ],
+    "headYaw": [
+      -60,
+      60
+    ],
+    "headPitch": [
+      -20,
+      20
+    ],
+    "runFrames": 49,
+    "method": "Actual skinned BackHair triangles against actual neck/collar/ribbon/jacket triangles; minimum vertex-face/edge-edge distance and edge-triangle intersection"
+  },
+  "limits": [
+    "Finite angular sampling is evidence over the stated range, not proof over infinitely many angles or arbitrary head rotations",
+    "Existing unrelated coplanar groups are tracked separately by zfight-check.mjs"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "revision": "flower-fairy-v3-backhair",
+  "sourceSHA256": "8de7ec891721c63854b2dd140db40b867c5549cf7a40e97fae11aeb0bda29d3f",
+  "build": "npm run build passed",
+  "backhair": "test-backhair.mjs passed",
+  "zfight": "zfight-check.mjs passed; 0 new groups",
+  "expressions": "npm run test:expressions passed",
+  "frontPixelIdentical": true,
+  "materials": 1,
+  "bones": 28,
+  "trianglesBefore": 8820,
+  "trianglesAfter": 8824,
+  "neckCollarMinClearance": 0.0298000229196525,
+  "coveredRearRays": 58905,
+  "bareScalpHits": 0,
+  "rearAngles": {
+    "targetPoints": 187,
+    "rays": 58905,
+    "skinHits": 0,
+    "yawDegrees": [
+      -60,
+      60
+    ],
+    "yawStep": 15,
+    "elevationDegrees": [
+      -85,
+      85
+    ],
+    "elevationStep": 5,
+    "excluded": "central neck-joint opening: |x|<=.2125 and z>=-.2125; this is neck attachment, not rear scalp"
+  },
+  "offlinePage": "actual current offline page opened and back render inspected"
+}

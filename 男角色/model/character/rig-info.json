@@ -1,0 +1,299 @@
+{
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "node": 30
+    },
+    {
+      "name": "hips",
+      "parent": 0,
+      "position": [
+        0,
+        1.1567554401435407,
+        0
+      ],
+      "node": 31
+    },
+    {
+      "name": "spine",
+      "parent": 1,
+      "position": [
+        0,
+        1.65,
+        0
+      ],
+      "node": 32
+    },
+    {
+      "name": "chest",
+      "parent": 2,
+      "position": [
+        0,
+        1.9838093444497609,
+        0
+      ],
+      "node": 33
+    },
+    {
+      "name": "neck",
+      "parent": 3,
+      "position": [
+        0,
+        2.26,
+        0
+      ],
+      "node": 34
+    },
+    {
+      "name": "head",
+      "parent": 4,
+      "position": [
+        0,
+        2.38,
+        0
+      ],
+      "node": 35
+    },
+    {
+      "name": "shoulder.L",
+      "parent": 3,
+      "position": [
+        0.25,
+        1.9838093444497609,
+        0
+      ],
+      "node": 36
+    },
+    {
+      "name": "upper_arm.L",
+      "parent": 6,
+      "position": [
+        0.3376605600478469,
+        1.9838093444497609,
+        0
+      ],
+      "node": 37
+    },
+    {
+      "name": "forearm.L",
+      "parent": 7,
+      "position": [
+        0.6808677548325359,
+        1.9838093444497609,
+        0
+      ],
+      "node": 38
+    },
+    {
+      "name": "hand.L",
+      "parent": 8,
+      "position": [
+        1.0431379760765551,
+        1.9838093444497609,
+        0
+      ],
+      "node": 39
+    },
+    {
+      "name": "thigh.L",
+      "parent": 1,
+      "position": [
+        0.22405460066985647,
+        1.1567554401435407,
+        0
+      ],
+      "node": 40
+    },
+    {
+      "name": "shin.L",
+      "parent": 10,
+      "position": [
+        0.22405460066985647,
+        0.6724725675598087,
+        0
+      ],
+      "node": 41
+    },
+    {
+      "name": "foot.L",
+      "parent": 11,
+      "position": [
+        0.22405460066985647,
+        0.09009184488038277,
+        0
+      ],
+      "node": 42
+    },
+    {
+      "name": "shoulder.R",
+      "parent": 3,
+      "position": [
+        -0.25,
+        1.9838093444497609,
+        0
+      ],
+      "node": 43
+    },
+    {
+      "name": "upper_arm.R",
+      "parent": 13,
+      "position": [
+        -0.3376605600478469,
+        1.9838093444497609,
+        0
+      ],
+      "node": 44
+    },
+    {
+      "name": "forearm.R",
+      "parent": 14,
+      "position": [
+        -0.6808677548325359,
+        1.9838093444497609,
+        0
+      ],
+      "node": 45
+    },
+    {
+      "name": "hand.R",
+      "parent": 15,
+      "position": [
+        -1.0431379760765551,
+        1.9838093444497609,
+        0
+      ],
+      "node": 46
+    },
+    {
+      "name": "thigh.R",
+      "parent": 1,
+      "position": [
+        -0.22405460066985647,
+        1.1567554401435407,
+        0
+      ],
+      "node": 47
+    },
+    {
+      "name": "shin.R",
+      "parent": 17,
+      "position": [
+        -0.22405460066985647,
+        0.6724725675598087,
+        0
+      ],
+      "node": 48
+    },
+    {
+      "name": "foot.R",
+      "parent": 18,
+      "position": [
+        -0.22405460066985647,
+        0.09009184488038277,
+        0
+      ],
+      "node": 49
+    },
+    {
+      "name": "vine_L_1",
+      "parent": 3,
+      "position": [
+        0.43,
+        2.06,
+        0.43
+      ],
+      "node": 50
+    },
+    {
+      "name": "vine_L_2",
+      "parent": 20,
+      "position": [
+        0.495,
+        1.6500000000000001,
+        0.448
+      ],
+      "node": 51
+    },
+    {
+      "name": "vine_R_1",
+      "parent": 3,
+      "position": [
+        -0.43,
+        2.06,
+        0.43
+      ],
+      "node": 52
+    },
+    {
+      "name": "vine_R_2",
+      "parent": 22,
+      "position": [
+        -0.495,
+        1.6350000000000002,
+        0.448
+      ],
+      "node": 53
+    },
+    {
+      "name": "vine_Front_1",
+      "parent": 3,
+      "position": [
+        -0.255,
+        1.5299999999999998,
+        0.46
+      ],
+      "node": 54
+    },
+    {
+      "name": "vine_Front_2",
+      "parent": 24,
+      "position": [
+        -0.2725,
+        1.19,
+        0.47800000000000004
+      ],
+      "node": 55
+    },
+    {
+      "name": "sleeve_soft_L",
+      "parent": 8,
+      "position": [
+        0.88,
+        1.9838093444497609,
+        0
+      ],
+      "node": 56
+    },
+    {
+      "name": "sleeve_soft_R",
+      "parent": 15,
+      "position": [
+        -0.88,
+        1.9838093444497609,
+        0
+      ],
+      "node": 57
+    }
+  ],
+  "vertices": 17648,
+  "maxWeightError": 0,
+  "clips": [
+    {
+      "name": "Idle",
+      "tracks": 3,
+      "duration": 4
+    },
+    {
+      "name": "Rig_Test",
+      "tracks": 13,
+      "duration": 2
+    }
+  ],
+  "source": "flower-fairy.glb; geometry and T-pose preserved"
+}

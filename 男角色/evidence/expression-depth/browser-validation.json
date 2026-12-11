@@ -1,0 +1,530 @@
+{
+  "revision": "flower-fairy-v2-expression-depth",
+  "gpuDrawStatesPass": true,
+  "drawStates": [
+    {
+      "layer": "anger",
+      "depthWrite": false,
+      "depthTest": true,
+      "renderOrder": 6
+    },
+    {
+      "layer": "anger",
+      "depthWrite": false,
+      "depthTest": true,
+      "renderOrder": 6
+    },
+    {
+      "layer": "anger",
+      "depthWrite": false,
+      "depthTest": true,
+      "renderOrder": 6
+    },
+    {
+      "layer": "anger",
+      "depthWrite": false,
+      "depthTest": true,
+      "renderOrder": 6
+    },
+    {
+      "layer": "anger",
+      "depthWrite": false,
+      "depthTest": true,
+      "renderOrder": 6
+    },
+    {
+      "layer": "anger",
+      "depthWrite": false,
+      "depthTest": true,
+      "renderOrder": 6
+    },
+    {
+      "layer": "anger",
+      "depthWrite": false,
+      "depthTest": true,
+      "renderOrder": 6
+    },
+    {
+      "layer": "anger",
+      "depthWrite": false,
+      "depthTest": true,
+      "renderOrder": 6
+    },
+    {
+      "layer": "anger",
+      "depthWrite": false,
+      "depthTest": true,
+      "renderOrder": 6
+    },
+    {
+      "layer": "anger",
+      "depthWrite": false,
+      "depthTest": true,
+      "renderOrder": 6
+    },
+    {
+      "layer": "anger",
+      "depthWrite": false,
+      "depthTest": true,
+      "renderOrder": 6
+    },
+    {
+      "layer": "anger",
+      "depthWrite": false,
+      "depthTest": true,
+      "renderOrder": 6
+    }
+  ],
+  "records": [
+    {
+      "state": "Angry",
+      "view": "front",
+      "interiorPixels": 5932,
+      "matchedInteriorPixels": 5932,
+      "unoccludedInteriorFraction": 1,
+      "changedPixels": 7072,
+      "stableFrameHashes": [
+        "c1282591",
+        "c1282591",
+        "c1282591",
+        "c1282591",
+        "c1282591",
+        "c1282591"
+      ],
+      "stable": true,
+      "stats": {
+        "addedMeshes": 9,
+        "visibleAddedMeshes": 2,
+        "addedVertices": 592,
+        "visibleAddedTriangles": 112,
+        "residentAddedTriangles": 296,
+        "addedMaterials": 0,
+        "addedBones": 0,
+        "addedDynamicParticles": 0,
+        "perFrameBlinkTimer": 0,
+        "perFrameGeometryRebuilds": 0,
+        "skinCloneVertices": 64
+      },
+      "panel": "Angry · 新增可见 112 三角面 / 2 draw calls · 新增材质/骨骼/动态粒子 0",
+      "placement": {
+        "z": 0.8275000047683716,
+        "clearance": 0.02,
+        "depthTest": true,
+        "depthWriteDuringDraw": false
+      }
+    },
+    {
+      "state": "Angry",
+      "view": "45",
+      "interiorPixels": 4292,
+      "matchedInteriorPixels": 4292,
+      "unoccludedInteriorFraction": 1,
+      "changedPixels": 5021,
+      "stableFrameHashes": [
+        "adcb1d29",
+        "adcb1d29",
+        "adcb1d29",
+        "adcb1d29",
+        "adcb1d29",
+        "adcb1d29"
+      ],
+      "stable": true,
+      "stats": {
+        "addedMeshes": 9,
+        "visibleAddedMeshes": 2,
+        "addedVertices": 592,
+        "visibleAddedTriangles": 112,
+        "residentAddedTriangles": 296,
+        "addedMaterials": 0,
+        "addedBones": 0,
+        "addedDynamicParticles": 0,
+        "perFrameBlinkTimer": 0,
+        "perFrameGeometryRebuilds": 0,
+        "skinCloneVertices": 64
+      },
+      "panel": "Angry · 新增可见 112 三角面 / 2 draw calls · 新增材质/骨骼/动态粒子 0",
+      "placement": {
+        "z": 0.8275000047683716,
+        "clearance": 0.02,
+        "depthTest": true,
+        "depthWriteDuringDraw": false
+      }
+    },
+    {
+      "state": "Angry",
+      "view": "side",
+      "interiorPixels": 0,
+      "matchedInteriorPixels": 0,
+      "unoccludedInteriorFraction": null,
+      "changedPixels": 0,
+      "stableFrameHashes": [
+        "c856f696",
+        "c856f696",
+        "c856f696",
+        "c856f696",
+        "c856f696",
+        "c856f696"
+      ],
+      "stable": true,
+      "stats": {
+        "addedMeshes": 9,
+        "visibleAddedMeshes": 2,
+        "addedVertices": 592,
+        "visibleAddedTriangles": 112,
+        "residentAddedTriangles": 296,
+        "addedMaterials": 0,
+        "addedBones": 0,
+        "addedDynamicParticles": 0,
+        "perFrameBlinkTimer": 0,
+        "perFrameGeometryRebuilds": 0,
+        "skinCloneVertices": 64
+      },
+      "panel": "Angry · 新增可见 112 三角面 / 2 draw calls · 新增材质/骨骼/动态粒子 0",
+      "placement": {
+        "z": 0.8275000047683716,
+        "clearance": 0.02,
+        "depthTest": true,
+        "depthWriteDuringDraw": false
+      }
+    },
+    {
+      "state": "Angry",
+      "view": "back",
+      "interiorPixels": 0,
+      "matchedInteriorPixels": 0,
+      "unoccludedInteriorFraction": null,
+      "changedPixels": 0,
+      "stableFrameHashes": [
+        "6fe79808",
+        "6fe79808",
+        "6fe79808",
+        "6fe79808",
+        "6fe79808",
+        "6fe79808"
+      ],
+      "stable": true,
+      "stats": {
+        "addedMeshes": 9,
+        "visibleAddedMeshes": 2,
+        "addedVertices": 592,
+        "visibleAddedTriangles": 112,
+        "residentAddedTriangles": 296,
+        "addedMaterials": 0,
+        "addedBones": 0,
+        "addedDynamicParticles": 0,
+        "perFrameBlinkTimer": 0,
+        "perFrameGeometryRebuilds": 0,
+        "skinCloneVertices": 64
+      },
+      "panel": "Angry · 新增可见 112 三角面 / 2 draw calls · 新增材质/骨骼/动态粒子 0",
+      "placement": {
+        "z": 0.8275000047683716,
+        "clearance": 0.02,
+        "depthTest": true,
+        "depthWriteDuringDraw": false
+      }
+    },
+    {
+      "state": "Scared",
+      "view": "front",
+      "interiorPixels": 3466,
+      "matchedInteriorPixels": 3466,
+      "unoccludedInteriorFraction": 1,
+      "changedPixels": 3870,
+      "stableFrameHashes": [
+        "212bd629",
+        "212bd629",
+        "212bd629",
+        "212bd629",
+        "212bd629",
+        "212bd629"
+      ],
+      "stable": true,
+      "stats": {
+        "addedMeshes": 9,
+        "visibleAddedMeshes": 2,
+        "addedVertices": 656,
+        "visibleAddedTriangles": 108,
+        "residentAddedTriangles": 328,
+        "addedMaterials": 0,
+        "addedBones": 0,
+        "addedDynamicParticles": 0,
+        "perFrameBlinkTimer": 0,
+        "perFrameGeometryRebuilds": 0,
+        "skinCloneVertices": 64
+      },
+      "panel": "Scared · 新增可见 108 三角面 / 2 draw calls · 新增材质/骨骼/动态粒子 0",
+      "placement": {
+        "z": 0.8275000047683716,
+        "clearance": 0.02,
+        "depthTest": true,
+        "depthWriteDuringDraw": false
+      }
+    },
+    {
+      "state": "Scared",
+      "view": "45",
+      "interiorPixels": 2482,
+      "matchedInteriorPixels": 2478,
+      "unoccludedInteriorFraction": 0.9983883964544722,
+      "changedPixels": 2833,
+      "stableFrameHashes": [
+        "279dcd08",
+        "279dcd08",
+        "279dcd08",
+        "279dcd08",
+        "279dcd08",
+        "279dcd08"
+      ],
+      "stable": true,
+      "stats": {
+        "addedMeshes": 9,
+        "visibleAddedMeshes": 2,
+        "addedVertices": 656,
+        "visibleAddedTriangles": 108,
+        "residentAddedTriangles": 328,
+        "addedMaterials": 0,
+        "addedBones": 0,
+        "addedDynamicParticles": 0,
+        "perFrameBlinkTimer": 0,
+        "perFrameGeometryRebuilds": 0,
+        "skinCloneVertices": 64
+      },
+      "panel": "Scared · 新增可见 108 三角面 / 2 draw calls · 新增材质/骨骼/动态粒子 0",
+      "placement": {
+        "z": 0.8275000047683716,
+        "clearance": 0.02,
+        "depthTest": true,
+        "depthWriteDuringDraw": false
+      }
+    },
+    {
+      "state": "Scared",
+      "view": "side",
+      "interiorPixels": 0,
+      "matchedInteriorPixels": 0,
+      "unoccludedInteriorFraction": null,
+      "changedPixels": 0,
+      "stableFrameHashes": [
+        "c856f696",
+        "c856f696",
+        "c856f696",
+        "c856f696",
+        "c856f696",
+        "c856f696"
+      ],
+      "stable": true,
+      "stats": {
+        "addedMeshes": 9,
+        "visibleAddedMeshes": 2,
+        "addedVertices": 656,
+        "visibleAddedTriangles": 108,
+        "residentAddedTriangles": 328,
+        "addedMaterials": 0,
+        "addedBones": 0,
+        "addedDynamicParticles": 0,
+        "perFrameBlinkTimer": 0,
+        "perFrameGeometryRebuilds": 0,
+        "skinCloneVertices": 64
+      },
+      "panel": "Scared · 新增可见 108 三角面 / 2 draw calls · 新增材质/骨骼/动态粒子 0",
+      "placement": {
+        "z": 0.8275000047683716,
+        "clearance": 0.02,
+        "depthTest": true,
+        "depthWriteDuringDraw": false
+      }
+    },
+    {
+      "state": "Scared",
+      "view": "back",
+      "interiorPixels": 0,
+      "matchedInteriorPixels": 0,
+      "unoccludedInteriorFraction": null,
+      "changedPixels": 0,
+      "stableFrameHashes": [
+        "6fe79808",
+        "6fe79808",
+        "6fe79808",
+        "6fe79808",
+        "6fe79808",
+        "6fe79808"
+      ],
+      "stable": true,
+      "stats": {
+        "addedMeshes": 9,
+        "visibleAddedMeshes": 2,
+        "addedVertices": 656,
+        "visibleAddedTriangles": 108,
+        "residentAddedTriangles": 328,
+        "addedMaterials": 0,
+        "addedBones": 0,
+        "addedDynamicParticles": 0,
+        "perFrameBlinkTimer": 0,
+        "perFrameGeometryRebuilds": 0,
+        "skinCloneVertices": 64
+      },
+      "panel": "Scared · 新增可见 108 三角面 / 2 draw calls · 新增材质/骨骼/动态粒子 0",
+      "placement": {
+        "z": 0.8275000047683716,
+        "clearance": 0.02,
+        "depthTest": true,
+        "depthWriteDuringDraw": false
+      }
+    },
+    {
+      "state": "Hungry",
+      "view": "front",
+      "interiorPixels": 4006,
+      "matchedInteriorPixels": 4006,
+      "unoccludedInteriorFraction": 1,
+      "changedPixels": 4652,
+      "stableFrameHashes": [
+        "58dc032",
+        "58dc032",
+        "58dc032",
+        "58dc032",
+        "58dc032",
+        "58dc032"
+      ],
+      "stable": true,
+      "stats": {
+        "addedMeshes": 9,
+        "visibleAddedMeshes": 3,
+        "addedVertices": 592,
+        "visibleAddedTriangles": 96,
+        "residentAddedTriangles": 296,
+        "addedMaterials": 0,
+        "addedBones": 0,
+        "addedDynamicParticles": 0,
+        "perFrameBlinkTimer": 0,
+        "perFrameGeometryRebuilds": 0,
+        "skinCloneVertices": 64
+      },
+      "panel": "Hungry · 新增可见 96 三角面 / 3 draw calls · 新增材质/骨骼/动态粒子 0",
+      "placement": {
+        "z": 0.8275000047683716,
+        "clearance": 0.02,
+        "depthTest": true,
+        "depthWriteDuringDraw": false
+      }
+    },
+    {
+      "state": "Hungry",
+      "view": "45",
+      "interiorPixels": 2974,
+      "matchedInteriorPixels": 2969,
+      "unoccludedInteriorFraction": 0.9983187626092804,
+      "changedPixels": 3351,
+      "stableFrameHashes": [
+        "b989d64e",
+        "b989d64e",
+        "b989d64e",
+        "b989d64e",
+        "b989d64e",
+        "b989d64e"
+      ],
+      "stable": true,
+      "stats": {
+        "addedMeshes": 9,
+        "visibleAddedMeshes": 3,
+        "addedVertices": 592,
+        "visibleAddedTriangles": 96,
+        "residentAddedTriangles": 296,
+        "addedMaterials": 0,
+        "addedBones": 0,
+        "addedDynamicParticles": 0,
+        "perFrameBlinkTimer": 0,
+        "perFrameGeometryRebuilds": 0,
+        "skinCloneVertices": 64
+      },
+      "panel": "Hungry · 新增可见 96 三角面 / 3 draw calls · 新增材质/骨骼/动态粒子 0",
+      "placement": {
+        "z": 0.8275000047683716,
+        "clearance": 0.02,
+        "depthTest": true,
+        "depthWriteDuringDraw": false
+      }
+    },
+    {
+      "state": "Hungry",
+      "view": "side",
+      "interiorPixels": 0,
+      "matchedInteriorPixels": 0,
+      "unoccludedInteriorFraction": null,
+      "changedPixels": 0,
+      "stableFrameHashes": [
+        "c856f696",
+        "c856f696",
+        "c856f696",
+        "c856f696",
+        "c856f696",
+        "c856f696"
+      ],
+      "stable": true,
+      "stats": {
+        "addedMeshes": 9,
+        "visibleAddedMeshes": 3,
+        "addedVertices": 592,
+        "visibleAddedTriangles": 96,
+        "residentAddedTriangles": 296,
+        "addedMaterials": 0,
+        "addedBones": 0,
+        "addedDynamicParticles": 0,
+        "perFrameBlinkTimer": 0,
+        "perFrameGeometryRebuilds": 0,
+        "skinCloneVertices": 64
+      },
+      "panel": "Hungry · 新增可见 96 三角面 / 3 draw calls · 新增材质/骨骼/动态粒子 0",
+      "placement": {
+        "z": 0.8275000047683716,
+        "clearance": 0.02,
+        "depthTest": true,
+        "depthWriteDuringDraw": false
+      }
+    },
+    {
+      "state": "Hungry",
+      "view": "back",
+      "interiorPixels": 0,
+      "matchedInteriorPixels": 0,
+      "unoccludedInteriorFraction": null,
+      "changedPixels": 0,
+      "stableFrameHashes": [
+        "6fe79808",
+        "6fe79808",
+        "6fe79808",
+        "6fe79808",
+        "6fe79808",
+        "6fe79808"
+      ],
+      "stable": true,
+      "stats": {
+        "addedMeshes": 9,
+        "visibleAddedMeshes": 3,
+        "addedVertices": 592,
+        "visibleAddedTriangles": 96,
+        "residentAddedTriangles": 296,
+        "addedMaterials": 0,
+        "addedBones": 0,
+        "addedDynamicParticles": 0,
+        "perFrameBlinkTimer": 0,
+        "perFrameGeometryRebuilds": 0,
+        "skinCloneVertices": 64
+      },
+      "panel": "Hungry · 新增可见 96 三角面 / 3 draw calls · 新增材质/骨骼/动态粒子 0",
+      "placement": {
+        "z": 0.8275000047683716,
+        "clearance": 0.02,
+        "depthTest": true,
+        "depthWriteDuringDraw": false
+      }
+    }
+  ],
+  "frontAnd45Pass": true,
+  "backPass": true,
+  "sideComplete": false,
+  "sideReason": "Only depth changed. At exact orthographic side view, the unchanged XY plane is edge-on and has zero projected area.",
+  "sharedMaterialDepthWriteRestored": true,
+  "webglError": 0
+}

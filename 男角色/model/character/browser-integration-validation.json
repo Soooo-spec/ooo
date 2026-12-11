@@ -1,0 +1,32 @@
+{
+  "pass": true,
+  "method": "Actual local browser: source preview and fixed offline playground; own-source batch import test and serialized HTML reload in iframe srcdoc",
+  "batchImported": 2,
+  "totalInstances": 3,
+  "allOriginalPhysics": true,
+  "multiplayerResponse": [
+    0.022615699011210317,
+    0.022615699011210317,
+    0.022615699011210317
+  ],
+  "globalDisableReset": true,
+  "singleResponse": 0.022615699011210317,
+  "restoredScene": "garden",
+  "restoredModels": 3,
+  "physicsAfterRestore": 3,
+  "manualUI": [
+    "actual GLB render",
+    "normal/happy expression switching",
+    "blink controls",
+    "in-place run",
+    "global physics off/on with run continuing",
+    "single/playground switching",
+    "save model collection via UI"
+  ],
+  "sourceSHA256": "5bb67eaf5b9aed764c63c6216ba391db1eead03fe8c186217b8ae543ae9395f2",
+  "limits": [
+    "Own-character duplicated regression fixtures; no unrelated third-party HTML tested",
+    "No device-independent FPS guarantee",
+    "Complete cloth self-collision not implemented"
+  ]
+}

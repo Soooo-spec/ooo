@@ -1,0 +1,14 @@
+{
+  "loadedFrom": "flower-fairy-rigged.glb",
+  "triangles": 8824,
+  "vertices": 17648,
+  "meshCount": 29,
+  "bones": 28,
+  "animations": [
+    "Idle",
+    "Rig_Test"
+  ],
+  "errors": [],
+  "scope": "Actual GLB loaded/rendered; see validation-report.json for numerical tests",
+  "webglError": 0
+}

@@ -1,0 +1,15 @@
+{
+  "name": "flower-fairy-voxel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node character/export.mjs && node character/rig-export.mjs",
+    "test:expressions": "node character/test-expressions.mjs && node character/test-expression-depth.mjs",
+    "start": "node character/server.mjs",
+    "test": "node character/test-flower.mjs && node character/test-expressions.mjs && node character/test-expression-depth.mjs",
+    "test:backhair": "node character/test-backhair.mjs && node character/zfight-check.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}

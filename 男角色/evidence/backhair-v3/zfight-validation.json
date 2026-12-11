@@ -1,0 +1,1130 @@
+{
+  "pass": true,
+  "before": "/Users/hawalalilongla/Documents/Codex/2026-12-08/an-zh/outputs/flower-fairy/model/revisions/backhair-before-v3/flower-fairy-rigged.glb",
+  "after": "/Users/hawalalilongla/Documents/Codex/2026-12-08/an-zh/outputs/flower-fairy/model/character/flower-fairy-rigged.glb",
+  "planeTolerance": 0.000001,
+  "positiveAreaTolerance": 1e-9,
+  "baselineCoplanarGroups": 124,
+  "currentCoplanarGroups": 124,
+  "newCoplanarGroups": [],
+  "backHairCoplanarGroups": [],
+  "scope": "All actual bind-pose GLB triangles, including same-mesh pairs; exact coplanarity within 1e-6 and positive projected intersection area. Shared edges/points excluded. Existing unrelated groups are reported as baseline, not repaired.",
+  "existingGroups": [
+    {
+      "meshes": [
+        "Bodice",
+        "Jacket"
+      ],
+      "plane": "1000000,0,0,-310000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.3115000266432766
+    },
+    {
+      "meshes": [
+        "Bodice",
+        "Jacket"
+      ],
+      "plane": "1000000,0,0,310000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.31150002664327653
+    },
+    {
+      "meshes": [
+        "Jacket",
+        "Jacket"
+      ],
+      "plane": "0,0,1000000,-205000",
+      "pairs": 8,
+      "projectedOverlapArea": 0.0979999966621391
+    },
+    {
+      "meshes": [
+        "Jacket",
+        "Jacket"
+      ],
+      "plane": "0,1000000,0,1450000",
+      "pairs": 7,
+      "projectedOverlapArea": 0.007700000214576626
+    },
+    {
+      "meshes": [
+        "Jacket",
+        "Jacket"
+      ],
+      "plane": "0,0,1000000,320000",
+      "pairs": 8,
+      "projectedOverlapArea": 0.011999987840653148
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Jacket"
+      ],
+      "plane": "0,0,1000000,340000",
+      "pairs": 10,
+      "projectedOverlapArea": 0.0011495032956005957
+    },
+    {
+      "meshes": [
+        "NeckRibbon",
+        "NeckRibbon"
+      ],
+      "plane": "0,0,1000000,180000",
+      "pairs": 8,
+      "projectedOverlapArea": 0.0060000420510774935
+    },
+    {
+      "meshes": [
+        "Shoe_R",
+        "Sole_R"
+      ],
+      "plane": "0,1000000,0,45000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.17100000111013647
+    },
+    {
+      "meshes": [
+        "Shoe_L",
+        "Sole_L"
+      ],
+      "plane": "0,1000000,0,45000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.17100000111013652
+    },
+    {
+      "meshes": [
+        "Shoe_R",
+        "Shoe_R"
+      ],
+      "plane": "0,1000000,0,145000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.10200000005960463
+    },
+    {
+      "meshes": [
+        "Shoe_L",
+        "Shoe_L"
+      ],
+      "plane": "0,1000000,0,145000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.10200000005960465
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "1000000,0,0,241500",
+      "pairs": 8,
+      "projectedOverlapArea": 0.002610003187655252
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "0,1000000,0,2173500",
+      "pairs": 60,
+      "projectedOverlapArea": 0.01957499306201972
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "0,1000000,0,2173500",
+      "pairs": 60,
+      "projectedOverlapArea": 0.01957499306201968
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "0,1000000,0,2144500",
+      "pairs": 48,
+      "projectedOverlapArea": 0.01797999376475845
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "0,1000000,0,2144500",
+      "pairs": 48,
+      "projectedOverlapArea": 0.01797999376475845
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "0,1000000,0,2202500",
+      "pairs": 52,
+      "projectedOverlapArea": 0.016964994568228864
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "0,1000000,0,2202500",
+      "pairs": 52,
+      "projectedOverlapArea": 0.016964994568228864
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "1000000,0,0,270500",
+      "pairs": 16,
+      "projectedOverlapArea": 0.005219995646477571
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "0,1000000,0,2115500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.015369995270967607
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "0,1000000,0,2115500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.015369995270967607
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "0,1000000,0,2231500",
+      "pairs": 20,
+      "projectedOverlapArea": 0.006524998581409314
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "0,1000000,0,2231500",
+      "pairs": 20,
+      "projectedOverlapArea": 0.006524998581409314
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "1000000,0,0,299500",
+      "pairs": 32,
+      "projectedOverlapArea": 0.010439991292955142
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "0,1000000,0,1999500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.01304999582171451
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "0,1000000,0,1999500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.01304999582171451
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "0,1000000,0,1970500",
+      "pairs": 24,
+      "projectedOverlapArea": 0.007829998834132823
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "0,1000000,0,1970500",
+      "pairs": 24,
+      "projectedOverlapArea": 0.007829998834132823
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "0,1000000,0,2028500",
+      "pairs": 44,
+      "projectedOverlapArea": 0.01435499607443802
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "0,1000000,0,2028500",
+      "pairs": 44,
+      "projectedOverlapArea": 0.01435499607443802
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "0,1000000,0,2057500",
+      "pairs": 36,
+      "projectedOverlapArea": 0.011744998251199235
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "0,1000000,0,2057500",
+      "pairs": 36,
+      "projectedOverlapArea": 0.011744998251199235
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "0,1000000,0,2086500",
+      "pairs": 36,
+      "projectedOverlapArea": 0.011744998251199235
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "0,1000000,0,2086500",
+      "pairs": 36,
+      "projectedOverlapArea": 0.011744998251199235
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "1000000,0,0,328500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.013049994480610394
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "1000000,0,0,357500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.013049994480610394
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "1000000,0,0,386500",
+      "pairs": 48,
+      "projectedOverlapArea": 0.015659997668265646
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "0,1000000,0,2260500",
+      "pairs": 20,
+      "projectedOverlapArea": 0.006524998581409314
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "0,1000000,0,2260500",
+      "pairs": 20,
+      "projectedOverlapArea": 0.006524998581409314
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "0,1000000,0,2289500",
+      "pairs": 20,
+      "projectedOverlapArea": 0.006524998581409314
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "0,1000000,0,2289500",
+      "pairs": 20,
+      "projectedOverlapArea": 0.006524998581409314
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "0,1000000,0,2318500",
+      "pairs": 12,
+      "projectedOverlapArea": 0.0039149994170664115
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "0,1000000,0,2318500",
+      "pairs": 12,
+      "projectedOverlapArea": 0.0039149994170664115
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "1000000,0,0,415500",
+      "pairs": 44,
+      "projectedOverlapArea": 0.016674999099969057
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "1000000,0,0,444500",
+      "pairs": 44,
+      "projectedOverlapArea": 0.016674999099969057
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "1000000,0,0,473500",
+      "pairs": 48,
+      "projectedOverlapArea": 0.015659997668265646
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "1000000,0,0,502500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.013049994480610394
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "1000000,0,0,531500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.013049994480610394
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "1000000,0,0,560500",
+      "pairs": 32,
+      "projectedOverlapArea": 0.010439991292955142
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "1000000,0,0,589500",
+      "pairs": 16,
+      "projectedOverlapArea": 0.005219995646477571
+    },
+    {
+      "meshes": [
+        "Flower_L",
+        "Flower_L"
+      ],
+      "plane": "1000000,0,0,618500",
+      "pairs": 8,
+      "projectedOverlapArea": 0.002610003187655252
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "1000000,0,0,-618500",
+      "pairs": 8,
+      "projectedOverlapArea": 0.002610003187655252
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "1000000,0,0,-589500",
+      "pairs": 16,
+      "projectedOverlapArea": 0.005219995646477571
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "1000000,0,0,-560500",
+      "pairs": 32,
+      "projectedOverlapArea": 0.010439991292955142
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "1000000,0,0,-531500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.013049994480610394
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "1000000,0,0,-502500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.013049994480610394
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "1000000,0,0,-473500",
+      "pairs": 48,
+      "projectedOverlapArea": 0.015659997668265646
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "1000000,0,0,-444500",
+      "pairs": 44,
+      "projectedOverlapArea": 0.016674999099969057
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "1000000,0,0,-415500",
+      "pairs": 44,
+      "projectedOverlapArea": 0.016674999099969057
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "1000000,0,0,-386500",
+      "pairs": 48,
+      "projectedOverlapArea": 0.015659997668265646
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "1000000,0,0,-357500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.013049994480610394
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "1000000,0,0,-328500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.013049994480610394
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "1000000,0,0,-299500",
+      "pairs": 32,
+      "projectedOverlapArea": 0.010439991292955142
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "1000000,0,0,-270500",
+      "pairs": 16,
+      "projectedOverlapArea": 0.005219995646477571
+    },
+    {
+      "meshes": [
+        "Flower_R",
+        "Flower_R"
+      ],
+      "plane": "1000000,0,0,-241500",
+      "pairs": 8,
+      "projectedOverlapArea": 0.002610003187655252
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "1000000,0,0,-414500",
+      "pairs": 8,
+      "projectedOverlapArea": 0.0026099978232387855
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "0,1000000,0,1683500",
+      "pairs": 52,
+      "projectedOverlapArea": 0.016964995574056944
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "0,1000000,0,1654500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.01536999860137711
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "0,1000000,0,1712500",
+      "pairs": 44,
+      "projectedOverlapArea": 0.014354995739161991
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "1000000,0,0,-385500",
+      "pairs": 16,
+      "projectedOverlapArea": 0.0052200010108940376
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "0,1000000,0,1625500",
+      "pairs": 32,
+      "projectedOverlapArea": 0.012760000107586267
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "0,1000000,0,1741500",
+      "pairs": 20,
+      "projectedOverlapArea": 0.006524997240305197
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "1000000,0,0,-356500",
+      "pairs": 36,
+      "projectedOverlapArea": 0.011744998251199235
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "0,1000000,0,1509500",
+      "pairs": 32,
+      "projectedOverlapArea": 0.010439998333751754
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "0,1000000,0,1538500",
+      "pairs": 36,
+      "projectedOverlapArea": 0.011744997245371147
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "0,1000000,0,1567500",
+      "pairs": 36,
+      "projectedOverlapArea": 0.011744997245371147
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "0,1000000,0,1596500",
+      "pairs": 36,
+      "projectedOverlapArea": 0.011744997245371147
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "1000000,0,0,-327500",
+      "pairs": 36,
+      "projectedOverlapArea": 0.011744998251199235
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "1000000,0,0,-298500",
+      "pairs": 44,
+      "projectedOverlapArea": 0.01435499607443802
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "0,1000000,0,1770500",
+      "pairs": 20,
+      "projectedOverlapArea": 0.006524997240305197
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "0,1000000,0,1799500",
+      "pairs": 12,
+      "projectedOverlapArea": 0.003914998746514353
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "1000000,0,0,-269500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.015369994466304604
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "1000000,0,0,-240500",
+      "pairs": 40,
+      "projectedOverlapArea": 0.015369994466304604
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "1000000,0,0,-211500",
+      "pairs": 44,
+      "projectedOverlapArea": 0.01435499607443802
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "1000000,0,0,-182500",
+      "pairs": 36,
+      "projectedOverlapArea": 0.011744998251199235
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "1000000,0,0,-153500",
+      "pairs": 36,
+      "projectedOverlapArea": 0.011744998251199235
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "1000000,0,0,-124500",
+      "pairs": 16,
+      "projectedOverlapArea": 0.0052200010108940376
+    },
+    {
+      "meshes": [
+        "Flower_Front",
+        "Flower_Front"
+      ],
+      "plane": "1000000,0,0,-95500",
+      "pairs": 8,
+      "projectedOverlapArea": 0.0026099978232387855
+    },
+    {
+      "meshes": [
+        "Vine_L",
+        "Vine_L"
+      ],
+      "plane": "0,0,1000000,465833",
+      "pairs": 3,
+      "projectedOverlapArea": 0.00029930028723873514
+    },
+    {
+      "meshes": [
+        "Vine_R",
+        "Vine_R"
+      ],
+      "plane": "0,0,1000000,465833",
+      "pairs": 3,
+      "projectedOverlapArea": 0.0002737504042187311
+    },
+    {
+      "meshes": [
+        "Vine_L",
+        "Vine_L"
+      ],
+      "plane": "0,0,1000000,416833",
+      "pairs": 1,
+      "projectedOverlapArea": 0.00029930028723867963
+    },
+    {
+      "meshes": [
+        "Vine_R",
+        "Vine_R"
+      ],
+      "plane": "0,0,1000000,416833",
+      "pairs": 1,
+      "projectedOverlapArea": 0.0002737504042187311
+    },
+    {
+      "meshes": [
+        "Vine_L",
+        "Vine_L"
+      ],
+      "plane": "0,1000000,0,1936000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010640003786086538
+    },
+    {
+      "meshes": [
+        "Vine_L",
+        "Vine_L"
+      ],
+      "plane": "0,1000000,0,1766000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.001063998411655831
+    },
+    {
+      "meshes": [
+        "Vine_L",
+        "Vine_L"
+      ],
+      "plane": "0,1000000,0,1596000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.001063999544143726
+    },
+    {
+      "meshes": [
+        "Vine_L",
+        "Vine_L"
+      ],
+      "plane": "0,1000000,0,1426000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010639984116558449
+    },
+    {
+      "meshes": [
+        "Vine_L",
+        "Vine_L"
+      ],
+      "plane": "0,1000000,0,1256000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010639995441437122
+    },
+    {
+      "meshes": [
+        "Vine_L",
+        "Vine_L"
+      ],
+      "plane": "0,1000000,0,1971700",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010640015110974094
+    },
+    {
+      "meshes": [
+        "Vine_L",
+        "Vine_L"
+      ],
+      "plane": "0,1000000,0,1837400",
+      "pairs": 4,
+      "projectedOverlapArea": 0.001063999544143726
+    },
+    {
+      "meshes": [
+        "Vine_L",
+        "Vine_L"
+      ],
+      "plane": "0,1000000,0,1703100",
+      "pairs": 4,
+      "projectedOverlapArea": 0.001063999544143726
+    },
+    {
+      "meshes": [
+        "Vine_L",
+        "Vine_L"
+      ],
+      "plane": "0,1000000,0,1568800",
+      "pairs": 4,
+      "projectedOverlapArea": 0.00106399954414374
+    },
+    {
+      "meshes": [
+        "Vine_L",
+        "Vine_L"
+      ],
+      "plane": "0,1000000,0,1434500",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010639995441436845
+    },
+    {
+      "meshes": [
+        "Vine_R",
+        "Vine_R"
+      ],
+      "plane": "0,1000000,0,1931000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010640003786086538
+    },
+    {
+      "meshes": [
+        "Vine_R",
+        "Vine_R"
+      ],
+      "plane": "0,1000000,0,1756000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010640006766315935
+    },
+    {
+      "meshes": [
+        "Vine_R",
+        "Vine_R"
+      ],
+      "plane": "0,1000000,0,1581000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.00106399954414374
+    },
+    {
+      "meshes": [
+        "Vine_R",
+        "Vine_R"
+      ],
+      "plane": "0,1000000,0,1406000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010639995441436845
+    },
+    {
+      "meshes": [
+        "Vine_R",
+        "Vine_R"
+      ],
+      "plane": "0,1000000,0,1231000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.00106399954414374
+    },
+    {
+      "meshes": [
+        "Vine_R",
+        "Vine_R"
+      ],
+      "plane": "0,1000000,0,1967750",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010640003786086538
+    },
+    {
+      "meshes": [
+        "Vine_R",
+        "Vine_R"
+      ],
+      "plane": "0,1000000,0,1829500",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010639995441437122
+    },
+    {
+      "meshes": [
+        "Vine_R",
+        "Vine_R"
+      ],
+      "plane": "0,1000000,0,1691250",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010639995441437122
+    },
+    {
+      "meshes": [
+        "Vine_R",
+        "Vine_R"
+      ],
+      "plane": "0,1000000,0,1553000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010640006766315935
+    },
+    {
+      "meshes": [
+        "Vine_R",
+        "Vine_R"
+      ],
+      "plane": "0,1000000,0,1414750",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010639995441437539
+    },
+    {
+      "meshes": [
+        "Vine_Front",
+        "Vine_Front"
+      ],
+      "plane": "0,0,1000000,495833",
+      "pairs": 3,
+      "projectedOverlapArea": 0.00041853307466510614
+    },
+    {
+      "meshes": [
+        "Vine_Front",
+        "Vine_Front"
+      ],
+      "plane": "0,0,1000000,446833",
+      "pairs": 1,
+      "projectedOverlapArea": 0.00041853307466510614
+    },
+    {
+      "meshes": [
+        "Vine_Front",
+        "Vine_Front"
+      ],
+      "plane": "0,1000000,0,1429333",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010640003786086677
+    },
+    {
+      "meshes": [
+        "Vine_Front",
+        "Vine_Front"
+      ],
+      "plane": "0,1000000,0,1282667",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010640003786086538
+    },
+    {
+      "meshes": [
+        "Vine_Front",
+        "Vine_Front"
+      ],
+      "plane": "0,1000000,0,1136000",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010639995441436984
+    },
+    {
+      "meshes": [
+        "Vine_Front",
+        "Vine_Front"
+      ],
+      "plane": "0,1000000,0,989333",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010639995441437122
+    },
+    {
+      "meshes": [
+        "Vine_Front",
+        "Vine_Front"
+      ],
+      "plane": "0,1000000,0,842667",
+      "pairs": 4,
+      "projectedOverlapArea": 0.001063999544143726
+    },
+    {
+      "meshes": [
+        "Vine_Front",
+        "Vine_Front"
+      ],
+      "plane": "0,1000000,0,1460133",
+      "pairs": 4,
+      "projectedOverlapArea": 0.001063999812364276
+    },
+    {
+      "meshes": [
+        "Vine_Front",
+        "Vine_Front"
+      ],
+      "plane": "0,1000000,0,1344267",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010640003786086538
+    },
+    {
+      "meshes": [
+        "Vine_Front",
+        "Vine_Front"
+      ],
+      "plane": "0,1000000,0,1228400",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010640001103876667
+    },
+    {
+      "meshes": [
+        "Vine_Front",
+        "Vine_Front"
+      ],
+      "plane": "0,1000000,0,1112533",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010639995441437122
+    },
+    {
+      "meshes": [
+        "Vine_Front",
+        "Vine_Front"
+      ],
+      "plane": "0,1000000,0,996667",
+      "pairs": 4,
+      "projectedOverlapArea": 0.0010640006766315935
+    }
+  ]
+}

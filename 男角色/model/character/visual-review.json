@@ -1,0 +1,27 @@
+{
+  "revision": "flower-fairy-v1",
+  "sourceSHA256": "5bb67eaf5b9aed764c63c6216ba391db1eead03fe8c186217b8ae543ae9395f2",
+  "views": [
+    "rig-front.png",
+    "rig-side.png",
+    "rig-back.png",
+    "rig-three.png"
+  ],
+  "pass": true,
+  "mouth": "none in actual base face or expression templates",
+  "hair": "stepped cap, asymmetric wide swept fringe; eyes unobscured; continuous back coverage",
+  "garments": "open lavender jacket over ivory crossover blouse, thick open flared sleeves, separate flared trouser legs",
+  "accessories": "three attached orchids and connected bud vines; no held props",
+  "hands": {
+    "arm_issue": false,
+    "hand_severity": "mild",
+    "decision": "accepted_unchanged",
+    "basis": "simple rectangular hands and straight local four-corner arms; cuff opening and attachment visible in side/three-quarter views"
+  },
+  "inferences": [
+    "back hair grouping",
+    "plain jacket back",
+    "simple ivory shoes"
+  ],
+  "userAppearanceApproval": "pending"
+}

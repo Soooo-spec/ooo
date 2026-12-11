@@ -1,0 +1,241 @@
+{
+  "id": "flower-fairy",
+  "label": "花仙子",
+  "styleBaseline": "silver-wolf-refined-dynamics",
+  "template": "customized-flower-fairy",
+  "reference": "../design/sheet-v1.png",
+  "identityFeatures": [
+    "蓬松棕色短卷发与翘起顶发",
+    "暖棕眼睛",
+    "淡紫短开襟花饰外套",
+    "白色交叠领内搭",
+    "淡紫喇叭袖及浅色翻袖口",
+    "紫色阔腿裤和白鞋",
+    "双肩与右前腹三朵兰花状花饰",
+    "连接在花饰上的粉紫垂落花藤"
+  ],
+  "partStructure": [
+    {
+      "id": "hair",
+      "root": "crown/temples",
+      "end": "above ears and nape",
+      "landmarks": "fringe ends above eyes; back covers occiput",
+      "layer": "outside head",
+      "geometry": "broad stepped voxel locks; thin fringe, full cap",
+      "motionGroup": "head",
+      "uncertainty": "rear curls inferred"
+    },
+    {
+      "id": "jacket",
+      "root": "shoulders",
+      "end": "waistband",
+      "layer": "over crossover ivory blouse",
+      "geometry": "open front panels, continuous back, hollow flared sleeves",
+      "motionGroup": "chest/arms",
+      "uncertainty": "minimal plain back inferred"
+    },
+    {
+      "id": "flower-vines",
+      "root": "two shoulder corsages and right front flower",
+      "end": "thigh/knee",
+      "layer": "in front of clothes",
+      "geometry": "connected stems and pixel buds, two bones each",
+      "motionGroup": "chest/vine chains",
+      "uncertainty": "vine paths inferred from visible ornaments"
+    },
+    {
+      "id": "trousers",
+      "root": "waistband and pelvis",
+      "end": "shoe tops",
+      "layer": "outer legs",
+      "geometry": "two separate four-corner flared legs with knee rings",
+      "motionGroup": "hips/thigh/shin",
+      "uncertainty": "rear seam inferred"
+    }
+  ],
+  "revisionState": {
+    "schemaVersion": 1,
+    "currentModel": {
+      "revision": "flower-fairy-v2-expression-depth",
+      "source": "character/model.mjs",
+      "model": "character/flower-fairy-rigged.glb",
+      "preview": "../花仙子.html",
+      "previous": {
+        "revision": "flower-fairy-v1",
+        "runtime": "revisions/expression-depth-v1/expressions.mjs",
+        "model": "character/flower-fairy-rigged.glb",
+        "note": "GLBs byte-identical; previous expression runtime preserved."
+      },
+      "runtime": "character/expressions.mjs"
+    },
+    "adoptedModel": null,
+    "requirements": [
+      {
+        "id": "source-character",
+        "part": "all",
+        "request": "使用安装的建模skill，帮我为这个图的角色建模",
+        "source": "用户原图与2026-12-08本轮请求",
+        "status": "active"
+      },
+      {
+        "id": "head-symbol-depth",
+        "part": "anger/sweat/spark",
+        "request": "按符号覆盖范围扫描头发+Z三角形求最大z+0.02；保持xy/图案/共享材质/眼型/虹膜/GLB不变，保留depthTest，提供实际截图。",
+        "source": "用户本轮明确改动要求",
+        "status": "active"
+      }
+    ],
+    "decisions": [
+      {
+        "revision": "flower-fairy-v1",
+        "parts": [
+          "all"
+        ],
+        "result": "pending",
+        "basis": "技术与视觉自检通过；用户尚未评审外形。"
+      },
+      {
+        "revision": "flower-fairy-v2-expression-depth",
+        "parts": [
+          "anger",
+          "sweat",
+          "spark"
+        ],
+        "result": "pending",
+        "basis": "深度修复、构建、回归和实际页面检查完成；纯侧面完整图案与仅改深度约束冲突，未标为通过。"
+      }
+    ],
+    "openIssues": [
+      {
+        "part": "head symbols",
+        "issue": "精确纯侧面时，原XY平面投影面积为零，不能完整显示图案。",
+        "status": "requires-scope-change",
+        "next": "只有允许调整图案朝向或另加侧向几何后才能满足。"
+      }
+    ],
+    "lastCheck": {
+      "revision": "flower-fairy-v2-expression-depth",
+      "result": "depth-fix-validated-with-side-view-constraint",
+      "reports": [
+        "character/expression-depth-validation.json",
+        "character/expression-verification.json",
+        "../evidence/expression-depth/browser-validation.json",
+        "../evidence/expression-depth/验收说明.md"
+      ],
+      "sha256": "5bb67eaf5b9aed764c63c6216ba391db1eead03fe8c186217b8ae543ae9395f2",
+      "reusedEvidence": "v1 GLB/body/rig and spring evidence still applies: both GLBs and all model geometry/rig/physics sources are unchanged."
+    }
+  },
+  "iteration": {
+    "changed": [
+      "computed emblem depth over real +Z hair triangles",
+      "emblem-only draw depthWrite and renderOrder",
+      "offline expression runtime and acceptance evidence"
+    ],
+    "preserved": [
+      "symbol x/y, pixel pattern, outline and size",
+      "eye and blink templates",
+      "iris palette and other layers",
+      "GLB bytes, export structure, body/garments and rig",
+      "existing lightweight physics"
+    ],
+    "affected": [
+      "three forehead emblems",
+      "source preview and offline expression viewer"
+    ]
+  },
+  "delivery": {
+    "mode": "final",
+    "status": "ready-with-known-constraint",
+    "technicalValidation": "build-and-expression-regressions-passed",
+    "userAppearanceApproval": "pending",
+    "fullRequestedAcceptance": false
+  },
+  "expressions": {
+    "template": "v5-eight-neutral-blink",
+    "default": "Normal",
+    "autoBlink": true,
+    "paletteSource": "character/model.mjs palette.iris",
+    "runtime": "character/expressions.mjs",
+    "bakedInGlb": false,
+    "headSymbols": {
+      "depthFunction": "symbolDepthFromHair",
+      "clearance": 0.02,
+      "fallback": 0.554,
+      "material": "same shared Face material; depthWrite off only during emblem draw",
+      "depthTest": true,
+      "renderOrder": 6,
+      "sideViewLimitation": "unchanged XY plane is edge-on at exact side view"
+    }
+  },
+  "accessories": {
+    "version": 1,
+    "palette": {},
+    "anchors": {},
+    "bones": [],
+    "dynamics": [],
+    "parts": []
+  },
+  "sleeveDesign": "open-bell-sleeves-with-pale-cuffs",
+  "dynamics": {
+    "requiredByDefault": true,
+    "optOut": "Only explicit user request for static/no animation",
+    "selected": [
+      "three two-bone flower-vine groups",
+      "two sleeve lower-edge bones"
+    ],
+    "omitted": [
+      "short hair remains rigid to head",
+      "no tail or animal ears",
+      "full cloth/self-collision"
+    ],
+    "targetCategories": [
+      2,
+      3
+    ],
+    "targetAddedBones": [
+      4,
+      8
+    ],
+    "requiredDelivery": [
+      "Basic animation",
+      "Character-appropriate secondary motion",
+      "Working runtime preview",
+      "Motion and settling validation"
+    ],
+    "status": "validated-lightweight",
+    "mode": "lightweight",
+    "reason": "花藤和宽袖有自由末端；短发缺少独立摆动的净空。",
+    "addedBones": 8
+  },
+  "limitations": [
+    "背面与鞋型依据原插画作最少推定",
+    "表情/自然眨眼和花藤袖缘弹簧在网页运行，不烘焙进 GLB",
+    "轻量动态不含完整布料自碰撞或足底IK",
+    "头顶符号只修改深度，精确纯侧面为平面侧缘；未增加billboard或侧向几何。"
+  ],
+  "scopeReview": {
+    "kept": [
+      "蓬松棕色短卷发与翘起顶发",
+      "暖棕眼睛",
+      "淡紫短开襟花饰外套",
+      "白色交叠领内搭",
+      "淡紫喇叭袖及浅色翻袖口",
+      "紫色阔腿裤和白鞋",
+      "双肩与右前腹三朵兰花状花饰",
+      "连接在花饰上的粉紫垂落花藤"
+    ],
+    "excluded": [
+      "插图背景",
+      "左上角真人照片",
+      "文字、水印和闪光图案",
+      "麦克风等手持物"
+    ],
+    "explicitlyRequestedProps": [],
+    "basis": "用户要求插图中央角色；仅角色本体及服装穿戴饰件。"
+  },
+  "inputReview": {
+    "path": "../design/input-review.json",
+    "route": "prepare_sheet"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "character_id": "flower-fairy",
+  "phase": "standardized",
+  "status": "ready",
+  "source_image": {
+    "path": "source.jpg",
+    "sha256": "2d8d96b333dba7e7b04491a65bc8b78b1212b3eeb434d3549e73f184287d157c"
+  },
+  "style_master": {
+    "path": "style-master.png",
+    "sha256": "d9b51548fc8d78e6f721e1df426fbe0574f61a9bba41683ccd464d2946d3ad8d"
+  },
+  "final_sheet": {
+    "path": "sheet-v1.png",
+    "sha256": "cfa918ece6c2ff5e2b75dab1a716755e5246afe19ca20e9439db28e1684105d8"
+  },
+  "views": [
+    "front",
+    "left",
+    "back",
+    "front-three-quarter"
+  ],
+  "identity_anchors": [
+    "蓬松棕色短卷发与翘起顶发",
+    "暖棕眼睛",
+    "淡紫短开襟花饰外套",
+    "白色交叠领内搭",
+    "淡紫喇叭袖及浅色翻袖口",
+    "紫色阔腿裤和白鞋",
+    "双肩与右前腹三朵兰花状花饰",
+    "连接在花饰上的粉紫垂落花藤"
+  ],
+  "scopeReview": {
+    "kept": [
+      "蓬松棕色短卷发与翘起顶发",
+      "暖棕眼睛",
+      "淡紫短开襟花饰外套",
+      "白色交叠领内搭",
+      "淡紫喇叭袖及浅色翻袖口",
+      "紫色阔腿裤和白鞋",
+      "双肩与右前腹三朵兰花状花饰",
+      "连接在花饰上的粉紫垂落花藤"
+    ],
+    "excluded": [
+      "插图背景",
+      "左上角真人照片",
+      "文字、水印和闪光图案",
+      "麦克风等手持物"
+    ],
+    "explicitlyRequestedProps": [],
+    "basis": "用户要求插图中央角色；仅角色本体及服装穿戴饰件。"
+  },
+  "inferred_details": [
+    "后发结构",
+    "纯紫背部衣片",
+    "简单象牙白鞋"
+  ],
+  "review": [
+    {
+      "check": "body",
+      "result": "pass",
+      "evidence": "可见头脸、肩腕、脚底与母版近似一致；宽袖和长裤遮挡内部关节，未声称精确尺寸。"
+    },
+    {
+      "check": "pose_camera",
+      "result": "pass",
+      "evidence": "正、朝画面左纯侧、背、左前斜视；中立站姿。"
+    },
+    {
+      "check": "identity",
+      "result": "pass",
+      "evidence": "棕短发、三花、紫白服装、阔裤和附着花藤保留。"
+    },
+    {
+      "check": "structure",
+      "result": "pass",
+      "evidence": "发型与服装各视角连贯，花饰连接衣物，袖口有厚度；后部为最少推定。"
+    },
+    {
+      "check": "layout_material",
+      "result": "pass",
+      "evidence": "横排四列完整全身，柔和材质、深蓝背景、无额外文字与地面。"
+    }
+  ],
+  "unresolved": [],
+  "model_target": "voxel-silver-wolf-refined-dynamics",
+  "model_notes": [
+    "建模使用体素母版比例；不逐像素复刻平滑四视图",
+    "无嘴脸部，八表情及眨眼使用v5母版",
+    "两类轻量附加动态：花藤、袖缘"
+  ]
+}

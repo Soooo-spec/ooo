@@ -1,0 +1,26 @@
+{
+  "route": "prepare_sheet",
+  "source": {
+    "path": "source.jpg",
+    "sha256": "2d8d96b333dba7e7b04491a65bc8b78b1212b3eeb434d3549e73f184287d157c"
+  },
+  "observations": [
+    "目标为中央插画人物",
+    "全身可见但动态透视与袖裤遮挡结构",
+    "只有正面插画，需四视图准备"
+  ],
+  "inferred": [
+    "后脑短卷发分组",
+    "外套背部连续裁片",
+    "简单白色鞋款"
+  ],
+  "dynamicsMode": "lightweight",
+  "preprocessing": {
+    "phase": "standardized",
+    "status": "ready",
+    "final": {
+      "path": "sheet-v1.png",
+      "sha256": "cfa918ece6c2ff5e2b75dab1a716755e5246afe19ca20e9439db28e1684105d8"
+    }
+  }
+}

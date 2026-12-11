@@ -1,0 +1,28 @@
+{
+  "build": {
+    "command": "npm run build",
+    "exitCode": 0
+  },
+  "regressions": [
+    {
+      "command": "node character/test-expression-depth.mjs",
+      "pass": true
+    },
+    {
+      "command": "node character/test-expressions.mjs",
+      "pass": true
+    }
+  ],
+  "glbInvariants": {
+    "flower-fairy.glb": {
+      "byteIdentical": true,
+      "sha256": "52f85457170e261b8a1adcbd6bf055d74b88e603c4d35c0daa747a57bafaee67"
+    },
+    "flower-fairy-rigged.glb": {
+      "byteIdentical": true,
+      "sha256": "5bb67eaf5b9aed764c63c6216ba391db1eead03fe8c186217b8ae543ae9395f2"
+    }
+  },
+  "fullRequestedAcceptance": false,
+  "unmet": "Exact side-view full glyph conflicts with retaining the original XY plane and changing only depth."
+}

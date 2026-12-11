@@ -1,0 +1,196 @@
+{
+  "pass": true,
+  "blinkResults": [
+    {
+      "fps": 30,
+      "pass": true,
+      "frames": [
+        "half",
+        "shut",
+        "open"
+      ],
+      "geometryAllocationsDuringBlink": 0
+    },
+    {
+      "fps": 60,
+      "pass": true,
+      "frames": [
+        "half",
+        "shut",
+        "open"
+      ],
+      "geometryAllocationsDuringBlink": 0
+    },
+    {
+      "fps": 144,
+      "pass": true,
+      "frames": [
+        "half",
+        "shut",
+        "open"
+      ],
+      "geometryAllocationsDuringBlink": 0
+    }
+  ],
+  "sourceSHA256": "8de7ec891721c63854b2dd140db40b867c5549cf7a40e97fae11aeb0bda29d3f",
+  "baseline": {
+    "triangles": 8824,
+    "vertices": 17648,
+    "meshes": 29,
+    "materials": 1,
+    "bones": 28
+  },
+  "states": {
+    "Normal": {
+      "addedMeshes": 9,
+      "visibleAddedMeshes": 0,
+      "addedVertices": 656,
+      "visibleAddedTriangles": 0,
+      "residentAddedTriangles": 328,
+      "addedMaterials": 0,
+      "addedBones": 0,
+      "addedDynamicParticles": 0,
+      "perFrameBlinkTimer": 1,
+      "perFrameGeometryRebuilds": 0,
+      "skinCloneVertices": 64,
+      "layers": []
+    },
+    "Happy": {
+      "addedMeshes": 9,
+      "visibleAddedMeshes": 2,
+      "addedVertices": 560,
+      "visibleAddedTriangles": 24,
+      "residentAddedTriangles": 280,
+      "addedMaterials": 0,
+      "addedBones": 0,
+      "addedDynamicParticles": 0,
+      "perFrameBlinkTimer": 0,
+      "perFrameGeometryRebuilds": 0,
+      "skinCloneVertices": 64,
+      "layers": [
+        "blush"
+      ]
+    },
+    "Angry": {
+      "addedMeshes": 9,
+      "visibleAddedMeshes": 2,
+      "addedVertices": 592,
+      "visibleAddedTriangles": 112,
+      "residentAddedTriangles": 296,
+      "addedMaterials": 0,
+      "addedBones": 0,
+      "addedDynamicParticles": 0,
+      "perFrameBlinkTimer": 0,
+      "perFrameGeometryRebuilds": 0,
+      "skinCloneVertices": 64,
+      "layers": [
+        "anger"
+      ]
+    },
+    "Crying": {
+      "addedMeshes": 9,
+      "visibleAddedMeshes": 1,
+      "addedVertices": 656,
+      "visibleAddedTriangles": 24,
+      "residentAddedTriangles": 328,
+      "addedMaterials": 0,
+      "addedBones": 0,
+      "addedDynamicParticles": 0,
+      "perFrameBlinkTimer": 0,
+      "perFrameGeometryRebuilds": 0,
+      "skinCloneVertices": 64,
+      "layers": [
+        "tears"
+      ]
+    },
+    "Scared": {
+      "addedMeshes": 9,
+      "visibleAddedMeshes": 2,
+      "addedVertices": 656,
+      "visibleAddedTriangles": 108,
+      "residentAddedTriangles": 328,
+      "addedMaterials": 0,
+      "addedBones": 0,
+      "addedDynamicParticles": 0,
+      "perFrameBlinkTimer": 0,
+      "perFrameGeometryRebuilds": 0,
+      "skinCloneVertices": 64,
+      "layers": [
+        "sweat"
+      ]
+    },
+    "Confused": {
+      "addedMeshes": 9,
+      "visibleAddedMeshes": 1,
+      "addedVertices": 752,
+      "visibleAddedTriangles": 112,
+      "residentAddedTriangles": 376,
+      "addedMaterials": 0,
+      "addedBones": 0,
+      "addedDynamicParticles": 0,
+      "perFrameBlinkTimer": 0,
+      "perFrameGeometryRebuilds": 0,
+      "skinCloneVertices": 64,
+      "layers": []
+    },
+    "Hungry": {
+      "addedMeshes": 9,
+      "visibleAddedMeshes": 3,
+      "addedVertices": 592,
+      "visibleAddedTriangles": 96,
+      "residentAddedTriangles": 296,
+      "addedMaterials": 0,
+      "addedBones": 0,
+      "addedDynamicParticles": 0,
+      "perFrameBlinkTimer": 0,
+      "perFrameGeometryRebuilds": 0,
+      "skinCloneVertices": 64,
+      "layers": [
+        "spark",
+        "drool"
+      ]
+    },
+    "Closed": {
+      "addedMeshes": 9,
+      "visibleAddedMeshes": 1,
+      "addedVertices": 560,
+      "visibleAddedTriangles": 16,
+      "residentAddedTriangles": 280,
+      "addedMaterials": 0,
+      "addedBones": 0,
+      "addedDynamicParticles": 0,
+      "perFrameBlinkTimer": 0,
+      "perFrameGeometryRebuilds": 0,
+      "skinCloneVertices": 64,
+      "layers": []
+    },
+    "BlinkShut": {
+      "addedMeshes": 9,
+      "visibleAddedMeshes": 1,
+      "addedVertices": 656,
+      "visibleAddedTriangles": 12,
+      "residentAddedTriangles": 328,
+      "addedMaterials": 0,
+      "addedBones": 0,
+      "addedDynamicParticles": 0,
+      "perFrameBlinkTimer": 1,
+      "perFrameGeometryRebuilds": 0,
+      "skinCloneVertices": 64
+    }
+  },
+  "checks": [
+    "Eight templates load on actual packaged GLB",
+    "v5 base generates exact approved iris colors",
+    "Iris recolor preserves pixel geometry",
+    "All optional layers independently toggle",
+    "All layers share original vertex-color material",
+    "Normal restores original Face geometry exactly",
+    "All original geometry and colors unchanged",
+    "Emblems inherit head transform"
+  ],
+  "limits": [
+    "Runtime expression geometry is not embedded in the unchanged baseline GLB",
+    "No other character head topology or engine tested",
+    "No full self-collision or performance stress benchmark"
+  ]
+}
